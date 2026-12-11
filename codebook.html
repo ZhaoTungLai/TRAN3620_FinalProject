@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7faf9" />
+    <meta
+      name="description"
+      content="Codebook for the MedTerm Frontline military medicine terminology corpus."
+    />
+    <title>Codebook | MedTerm Frontline</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css?v=corpus47" />
+  </head>
+  <body data-page="codebook">
+    <a class="skip-link" href="#main">
+      <span class="lang-en">Skip to content</span>
+      <span class="lang-zh">跳至主要內容</span>
+    </a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="MedTerm Frontline home">
+        <span class="brand-mark" aria-hidden="true">MF</span>
+        <span class="brand-copy"><strong>MedTerm<br />Frontline</strong><small>TRAN3620 // 26–27</small></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="index.html" data-nav="explorer"><span class="lang-en">Explorer</span><span class="lang-zh">語料探索</span></a>
+        <a href="codebook.html" data-nav="codebook"><span class="lang-en">Codebook</span><span class="lang-zh">分類碼簿</span></a>
+        <a href="ai-use.html" data-nav="ai-use"><span class="lang-en">AI use</span><span class="lang-zh">AI 使用</span></a>
+        <a href="sources.html" data-nav="sources"><span class="lang-en">Sources</span><span class="lang-zh">資料來源</span></a>
+        <a href="learning-report.html" data-nav="learning-report"><span class="lang-en">Learning Report</span><span class="lang-zh">學習報告</span></a>
+      </nav>
+      <button class="language-toggle" type="button" aria-label="Switch interface language">
+        <span class="lang-en">繁</span><span class="lang-zh">EN</span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="page-hero compact-hero">
+        <p class="eyebrow">02 / CODEBOOK</p>
+        <h1 class="lang-en">Rules before results.</h1>
+        <h1 class="lang-zh">先定規則，再看結果。</h1>
+        <p class="page-lede lang-en">
+          Every entry receives one military-medicine domain that answers
+          “Where in operational care is this concept relevant?”
+        </p>
+        <p class="page-lede lang-zh">
+          每組術語只標記一個軍事醫療領域，用以回答
+          「此概念在戰地照護中何處相關？」
+        </p>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading narrow">
+          <div>
+            <p class="section-index">A / DOMAIN CODEBOOK</p>
+            <h2 class="lang-en">Seven domains, one priority order</h2>
+            <h2 class="lang-zh">七個領域，一個判讀順序</h2>
+          </div>
+          <p class="section-intro lang-en">
+            A term can seem relevant to several areas. To make decisions
+            repeatable, apply the rules from top to bottom. The first matching
+            domain wins.
+          </p>
+          <p class="section-intro lang-zh">
+            同一術語可能涉及多個領域。為使判斷可重現，請由上而下套用規則；
+            第一個符合的領域即為分類結果。
+          </p>
+        </div>
+
+        <ol class="decision-funnel" aria-label="Classification priority">
+          <li><span>01</span><strong>Medical Treatment &amp; Prevention</strong><small>醫療處置與預防</small></li>
+          <li><span>02</span><strong>CBRN Exposure</strong><small>化生放核暴露</small></li>
+          <li><span>03</span><strong>Psychological health</strong><small>心理健康</small></li>
+          <li><span>04</span><strong>Critical Illness</strong><small>危重症</small></li>
+          <li><span>05</span><strong>Environmental &amp; field injury</strong><small>環境與野外傷害</small></li>
+          <li><span>06</span><strong>Casualty</strong><small>戰傷</small></li>
+          <li><span>07</span><strong>Infectious Disease</strong><small>傳染病</small></li>
+        </ol>
+
+        <div class="codebook-list">
+          <details class="codebook-entry" open>
+            <summary>
+              <span class="code-index">01</span>
+              <span><strong>Medical Treatment &amp; Prevention</strong><small>醫療處置與預防</small></span>
+              <span class="pill" id="countTreatment">-- entries</span>
+            </summary>
+            <dl class="definition-grid">
+              <div>
+                <dt>Definition / 定義</dt>
+                <dd>
+                  <span class="lang-en">Terms related to medical care, prevention, stabilization, evacuation, treatment procedures, medication use, clinical protocols, and health-protection measures in military settings.</span>
+                  <span class="lang-zh">與軍事環境中的醫療照護、預防、穩定、後送、治療程序、藥物使用、臨床規範及健康保護措施相關的術語。</span>
+                </dd>
+              </div>
+              <div>
+                <dt>Decision rule / 判斷規則</dt>
+                <dd>
+                  <span class="lang-en">Use this code when the term refers to what medical personnel, combat medics, or service members do to prevent, assess, stabilize, treat, monitor, or evacuate a patient. It describes what clinicians do to a patient, rather than the wound, disease, symptom, or physiological threat being treated.</span>
+                  <span class="lang-zh">若術語描述醫療人員、戰鬥醫護人員或軍人為預防、評估、穩定、治療、監測或後送病人所採取的行動，而非所處理的傷口、疾病、症狀或生理威脅，即使用此代碼。</span>
+                </dd>
+              </div>
+              <div class="source-entry">
+                <dt>Source / 來源</dt>
+                <dd>
+                  <ul class="source-citation-list">
+                    <li>
+                      Kisling, Lisa, and Joe Das. 2023. “Prevention Strategies.”
+                      National Library of Medicine. StatPearls Publishing. August 1,
+                      2023.
+                      <a href="https://www.ncbi.nlm.nih.gov/books/NBK537222/" target="_blank" rel="noreferrer">ncbi.nlm.nih.gov/books/NBK537222 ↗</a>
+                    </li>
+                    <li>
+                      “Treatment Definition.” n.d. Hsc.Unm.Edu. Accessed December
+                      8, 2026.
+                      <a href="https://hsc.unm.edu/about/administrative-departments/privacy-office/treatment-definition.html" target="_blank" rel="noreferrer">hsc.unm.edu/treatment-definition ↗</a>
+                    </li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>Positive / 正例</dt>
+                <dd><b>blood transfusion</b> → <b>輸血法</b></dd>
+              </div>
+              <div>
+                <dt>Negative / 反例</dt>
+                <dd><b>hemorrhagic shock</b> → <b>失血性休克</b> is a clinical condition and remains under critical illness.</dd>
+              </div>
+              <div>
+                <dt>Boundary case / 邊界案例</dt>
+                <dd>
+                  <span class="lang-en"><b>negative pressure wound therapy</b> → <b>負壓傷口治療</b> contains “wound,” but the term names a treatment, so it belongs here.</span>
+                  <span class="lang-zh"><b>negative pressure wound therapy</b> → <b>負壓傷口治療</b> 含有「傷口」，但術語所指為治療方法，因此歸入醫療處置。</span>
+                </dd>
+              </div>
+            </dl>
+          </details>
+
+          <details class="codebook-entry">
+            <summary>
+              <span class="code-index">02</span>
+              <span><strong>CBRN Exposure</strong><small>化生放核暴露</small></span>
+              <span class="pill" id="countCbrn">-- entries</span>
+            </summary>
+            <dl class="definition-grid">
+              <div>
+                <dt>Definition / 定義</dt>
+                <dd>
+                  <span class="lang-en">Terms related to chemical, biological, radiological, or nuclear hazards, including exposure, contamination, warfare agents, radiation syndromes, radioactive substances, and contamination.</span>
+                  <span class="lang-zh">與化學、生物、輻射或核危害相關的術語，包括暴露、污染、戰劑、輻射症候群及放射性物質。</span>
+                </dd>
+              </div>
+              <div>
+                <dt>Decision rule / 判斷規則</dt>
+                <dd>
+                  <span class="lang-en">Use this code when a chemical, biological, radiological, or nuclear hazard is the defining mechanism.</span>
+                  <span class="lang-zh">只有當化生放核危害是界定機制時，才歸入此類。</span>
+                </dd>
+              </div>
+              <div class="source-entry">
+                <dt>Source / 來源</dt>
+                <dd>
+                  <ul class="source-citation-list">
+                    <li>
+                      Crown Copyright. n.d. “Chemical, Biological, Radiological
+                      &amp; Nuclear (CBRN) Threats.” National Protective Security
+                      Agency (NPSA). Accessed December 8, 2026.
+                      <a href="https://www.npsa.gov.uk/national-security/explosives-weapons-cbrn/chemical-biological-radiological-nuclear" target="_blank" rel="noreferrer">npsa.gov.uk/CBRN-threats ↗</a>
+                    </li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>Positive / 正例</dt>
+                <dd><b>acute radiation syndrome</b> → <b>急性放射性症候群</b></dd>
+              </div>
+              <div>
+                <dt>Negative / 反例</dt>
+                <dd><b>heat exhaustion</b> → <b>熱衰竭</b> is an environmental injury, not a CBRN exposure.</dd>
+              </div>
+              <div>
+                <dt>Boundary case / 邊界案例</dt>
+                <dd>
+                  <span class="lang-en"><b>chemical burn</b> → <b>化學灼傷</b> is also a burn, but the chemical agent is the defining mechanism, so it stays in CBRN.</span>
+                  <span class="lang-zh"><b>chemical burn</b> → <b>化學灼傷</b> 也是燒傷，但化學劑是界定機制，因此歸入化生放核。</span>
+                </dd>
+              </div>
+            </dl>
+          </details>
+
+          <details class="codebook-entry">
+            <summary>
+              <span class="code-index">03</span>
+              <span><strong>Psychological health</strong><small>心理健康</small></span>
+              <span class="pill" id="countPsych">-- entries</span>
+            </summary>
+            <dl class="definition-grid">
+              <div>
+                <dt>Definition / 定義</dt>
+                <dd>
+                  <span class="lang-en">Terms related to mental health, combat stress, trauma reactions, psychological distress, and altered mental states.</span>
+                  <span class="lang-zh">與心理健康、戰鬥壓力、創傷反應、心理困擾及精神狀態改變相關的術語。</span>
+                </dd>
+              </div>
+              <div>
+                <dt>Decision rule / 判斷規則</dt>
+                <dd>
+                  <span class="lang-en">Use this code when a psychological or psychiatric condition is central. Treatments such as occupational therapy belong to the medical-treatment domain.</span>
+                  <span class="lang-zh">若核心是心理或精神狀況，即歸入此類；職能治療等處置則歸入醫療處置。</span>
+                </dd>
+              </div>
+              <div class="source-entry">
+                <dt>Source / 來源</dt>
+                <dd>
+                  <ul class="source-citation-list">
+                    <li>
+                      Cesur, Resul, Joseph J. Sabia, and Erdal Tekin. 2013. “The
+                      Psychological Costs of War: Military Combat and Mental
+                      Health.” Journal of Health Economics 32 (1): 51–65.
+                      <a href="https://doi.org/10.1016/j.jhealeco.2012.09.001" target="_blank" rel="noreferrer">doi.org/10.1016/j.jhealeco.2012.09.001 ↗</a>
+                    </li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>Positive / 正例</dt>
+                <dd><b>post-traumatic stress disorder</b> → <b>創傷後精神壓力障礙</b></dd>
+              </div>
+              <div>
+                <dt>Negative / 反例</dt>
+                <dd><b>blast injury</b> → <b>爆炸傷</b> is acute physical injury, not psychological health.</dd>
+              </div>
+              <div>
+                <dt>Boundary case / 邊界案例</dt>
+                <dd>
+                  <span class="lang-en"><b>post-traumatic syndrome</b> → <b>創傷後症候群</b> contains trauma vocabulary, but the explicit post-trauma psychological phrase takes priority.</span>
+                  <span class="lang-zh"><b>post-traumatic syndrome</b> → <b>創傷後症候群</b> 含有外傷詞彙；但明確的創傷後心理用語優先。</span>
+                </dd>
+              </div>
+            </dl>
+          </details>
+
+          <details class="codebook-entry">
+            <summary>
+              <span class="code-index">04</span>
+              <span><strong>Critical Illness</strong><small>危重症</small></span>
+              <span class="pill" id="countCritical">-- entries</span>
+            </summary>
+            <dl class="definition-grid">
+              <div>
+                <dt>Definition / 定義</dt>
+                <dd>
+                  <span class="lang-en">Terms describing life-threatening medical conditions, physiologic instability, organ failure, resuscitation, shock, respiratory failure, neurologic emergencies, and intensive-care needs.</span>
+                  <span class="lang-zh">描述危及生命的醫療狀況、生理不穩定、器官衰竭、復甦、休克、呼吸衰竭、神經急症及重症照護需求的術語。</span>
+                </dd>
+              </div>
+              <div>
+                <dt>Decision rule / 判斷規則</dt>
+                <dd>
+                  <span class="lang-en">Use this code when the term's main concept is a dangerous clinical condition. Interventions such as transfusion or ventilation belong to medical treatment.</span>
+                  <span class="lang-zh">若術語的核心概念是危險的臨床狀況，即歸入此類；輸血或換氣等具名處置則歸入醫療處置。</span>
+                </dd>
+              </div>
+              <div class="source-entry">
+                <dt>Source / 來源</dt>
+                <dd>
+                  <ul class="source-citation-list">
+                    <li>
+                      Bennett, Kathryn A., Laura C. Robertson, and Mohammed
+                      Al-Haddad. 2016. “Recognizing the Critically Ill Patient.”
+                      Anaesthesia &amp; Intensive Care Medicine 17 (1): 1–4.
+                      <a href="https://doi.org/10.1016/j.mpaic.2015.10.001" target="_blank" rel="noreferrer">doi.org/10.1016/j.mpaic.2015.10.001 ↗</a>
+                    </li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>Positive / 正例</dt>
+                <dd><b>secondary hemorrhage</b> → <b>續發性出血</b></dd>
+              </div>
+              <div>
+                <dt>Negative / 反例</dt>
+                <dd><b>heat stroke</b> → <b>中暑</b> is a core emergency, but its external heat mechanism determines the environmental category.</dd>
+              </div>
+              <div>
+                <dt>Boundary case / 邊界案例</dt>
+                <dd>
+                  <span class="lang-en"><b>dengue shock syndrome</b> → <b>登革熱休克症候群</b> names an infection, but shock creates the immediate survival threat, so critical illness wins.</span>
+                  <span class="lang-zh"><b>dengue shock syndrome</b> → <b>登革熱休克症候群</b> 雖含傳染病名稱，但休克構成即時生命威脅，因此優先歸入危重症。</span>
+                </dd>
+              </div>
+            </dl>
+          </details>
+
+          <details class="codebook-entry">
+            <summary>
+              <span class="code-index">05</span>
+              <span><strong>Environmental &amp; field injury</strong><small>環境與野外傷害</small></span>
+              <span class="pill" id="countEnvironment">-- entries</span>
+            </summary>
+            <dl class="definition-grid">
+              <div>
+                <dt>Definition / 定義</dt>
+                <dd>
+                  <span class="lang-en">Terms describing injuries or illnesses caused by environmental conditions, terrain, weather, altitude, animals, plants, or field conditions.</span>
+                  <span class="lang-zh">描述由環境條件、地形、天氣、高度、動物、植物或野外情況造成的傷害或疾病之術語。</span>
+                </dd>
+              </div>
+              <div>
+                <dt>Decision rule / 判斷規則</dt>
+                <dd>
+                  <span class="lang-en">Use this code when a non-CBRN physical environment or naturally occurring biological hazard is the main explanatory mechanism.</span>
+                  <span class="lang-zh">若非化生放核的物理環境或自然生物危害是主要致傷機制，即歸入此類。</span>
+                </dd>
+              </div>
+              <div class="source-entry">
+                <dt>Source / 來源</dt>
+                <dd>
+                  <ul class="source-citation-list">
+                    <li>
+                      A, Gianna. 2024. “Environmental Injury &amp; Illnesses —
+                      Lesson 4 | Advanced Medical Certification.” Advanced Medical
+                      Certification. AMC Certifications. June 2024.
+                      <a href="https://advancedmedicalcertification.com/lesson/environmental-injury-and-illnesses-management-cpr-first-aid-online-handbook" target="_blank" rel="noreferrer">advancedmedicalcertification.com/environmental-injury ↗</a>
+                    </li>
+                    <li>
+                      “Field Hazards | Environmental Health &amp; Safety.” 2026.
+                      Ucsb.Edu. 2026.
+                      <a href="https://www.ehs.ucsb.edu/programs-services/field-research-safety/field-hazards" target="_blank" rel="noreferrer">ehs.ucsb.edu/field-hazards ↗</a>
+                    </li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>Positive / 正例</dt>
+                <dd><b>heat exhaustion</b> → <b>熱衰竭</b></dd>
+              </div>
+              <div>
+                <dt>Negative / 反例</dt>
+                <dd><b>acute radiation syndrome</b> → <b>急性放射性症候群</b> is a radiological CBRN hazard.</dd>
+              </div>
+              <div>
+                <dt>Boundary case / 邊界案例</dt>
+                <dd>
+                  <span class="lang-en"><b>chemical burn</b> → <b>化學灼傷</b> is excluded from this category because the chemical warfare or toxic-agent mechanism is CBRN-specific.</span>
+                  <span class="lang-zh"><b>chemical burn</b> → <b>化學灼傷</b> 不歸入此類，因為化學戰劑或毒劑機制屬於化生放核。</span>
+                </dd>
+              </div>
+            </dl>
+          </details>
+
+          <details class="codebook-entry">
+            <summary>
+              <span class="code-index">06</span>
+              <span><strong>Casualty</strong><small>戰傷</small></span>
+              <span class="pill" id="countCombat">-- entries</span>
+            </summary>
+            <dl class="definition-grid">
+              <div>
+                <dt>Definition / 定義</dt>
+                <dd>
+                  <span class="lang-en">Terms describing a physical injury associated with weapons, blasts, burns, fractures, amputation, crush mechanisms, or other tissue trauma.</span>
+                  <span class="lang-zh">描述由武器、爆炸、燒傷、骨折、截肢、擠壓機制或其他組織外傷造成的身體損傷之術語。</span>
+                </dd>
+              </div>
+              <div>
+                <dt>Decision rule / 判斷規則</dt>
+                <dd>
+                  <span class="lang-en">Use this code when the head concept is a wound, traumatic injury, combat wound, injury mechanism, burn, fracture, amputation, or tissue trauma.</span>
+                  <span class="lang-zh">若核心概念為傷口、創傷、戰傷、致傷機制、燒傷、骨折、截肢或組織外傷，即歸入此類。</span>
+                </dd>
+              </div>
+              <div class="source-entry">
+                <dt>Source / 來源</dt>
+                <dd>
+                  <ul class="source-citation-list">
+                    <li>
+                      Shrader, Charles R. “Casualties.” In The Oxford Companion
+                      to American Military History. Oxford University Press, 2000.
+                      <a href="https://www.oxfordreference.com/view/10.1093/acref/9780195071986.001.0001/acref-9780195071986-e-0151" target="_blank" rel="noreferrer">oxfordreference.com/casualties ↗</a>
+                    </li>
+                    <li>
+                      Oxford Dictionaries. “Battle Casualty.” In The Oxford
+                      Essential Dictionary of the U.S. Military. Oxford University
+                      Press, 2001.
+                      <a href="https://www.oxfordreference.com/view/10.1093/acref/9780199891580.001.0001/acref-9780199891580-e-887" target="_blank" rel="noreferrer">oxfordreference.com/battle-casualty ↗</a>
+                    </li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>Positive / 正例</dt>
+                <dd><b>blast injury</b> → <b>爆炸傷</b></dd>
+              </div>
+              <div>
+                <dt>Negative / 反例</dt>
+                <dd><b>chemical burn</b> → <b>化學灼傷</b> is a burn, but its chemical mechanism is classified under CBRN.</dd>
+              </div>
+              <div>
+                <dt>Boundary case / 邊界案例</dt>
+                <dd>
+                  <span class="lang-en"><b>amputation neuroma</b> → <b>截肢性神經瘤</b> describes a later complication, but the explicit amputation mechanism keeps it in trauma.</span>
+                  <span class="lang-zh"><b>amputation neuroma</b> → <b>截肢性神經瘤</b> 描述後期併發症，但截肢機制明確，因此仍歸入戰傷。</span>
+                </dd>
+              </div>
+            </dl>
+          </details>
+
+          <details class="codebook-entry">
+            <summary>
+              <span class="code-index">07</span>
+              <span><strong>Infectious Disease</strong><small>傳染病</small></span>
+              <span class="pill" id="countInfectious">-- entries</span>
+            </summary>
+            <dl class="definition-grid">
+              <div>
+                <dt>Definition / 定義</dt>
+                <dd>
+                  <span class="lang-en">Terms describing an infectious, vector-borne, or vaccine-preventable disease that affects force health protection.</span>
+                  <span class="lang-zh">描述影響部隊健康保護的傳染病、蟲媒疾病或疫苗可預防疾病的術語。</span>
+                </dd>
+              </div>
+              <div>
+                <dt>Decision rule / 判斷規則</dt>
+                <dd>
+                  <span class="lang-en">Use this code when disease transmission, prevention, immunity, sanitation, or infection is the main concept.</span>
+                  <span class="lang-zh">若主要概念涉及疾病傳播、預防、免疫、衛生或感染，即歸入此類。</span>
+                </dd>
+              </div>
+              <div class="source-entry">
+                <dt>Source / 來源</dt>
+                <dd>
+                  <ul class="source-citation-list">
+                    <li>
+                      Lackie, John. “Infectious Diseases.” In A Dictionary of
+                      Biomedicine, edited by Brian Nation. Oxford University Press.
+                      <a href="https://www.oxfordreference.com/view/10.1093/acref/9780191829116.001.0001/acref-9780191829116-e-4791" target="_blank" rel="noreferrer">oxfordreference.com/infectious-diseases ↗</a>
+                    </li>
+                    <li>
+                      Geddes, A. 2001. “Infectious Diseases.” In The Oxford
+                      Companion to Medicine. Oxford University Press. Retrieved
+                      December 9, 2026.
+                      <a href="https://www.oxfordreference.com/view/10.1093/acref/9780192629500.001.0001/acref-9780192629500-e-259" target="_blank" rel="noreferrer">oxfordreference.com/infectious-diseases-medicine ↗</a>
+                    </li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>Positive / 正例</dt>
+                <dd><b>malaria</b> → <b>瘧疾</b></dd>
+              </div>
+              <div>
+                <dt>Negative / 反例</dt>
+                <dd><b>venomous snake bite</b> → <b>毒蛇咬傷</b> is an environmental injury, not an infectious disease.</dd>
+              </div>
+              <div>
+                <dt>Boundary case / 邊界案例</dt>
+                <dd>
+                  <span class="lang-en"><b>dengue shock syndrome</b> → <b>登革熱休克症候群</b> includes an infectious disease name, but shock makes critical illness the stronger classification.</span>
+                  <span class="lang-zh"><b>dengue shock syndrome</b> → <b>登革熱休克症候群</b> 含有傳染病名稱，但休克使危重症成為較強的分類。</span>
+                </dd>
+              </div>
+            </dl>
+          </details>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading narrow">
+          <div>
+            <p class="section-index">B / DOMAIN CODEBOOK REVISIONS</p>
+            <h2 class="lang-en">How the domain rules changed</h2>
+            <h2 class="lang-zh">領域判斷規則的修訂記錄</h2>
+          </div>
+        </div>
+        <ol class="timeline">
+          <li>
+            <span>v0.1</span>
+            <div>
+              <h3>Tested on 24 entries</h3>
+              <p class="lang-en">The first injury, disease, and critical-care definitions established separate coding.</p>
+              <p class="lang-zh">初版外傷、疾病及重症定義建立了各自的編碼類別。</p>
+            </div>
+          </li>
+          <li>
+            <span>v1.4</span>
+            <div>
+              <h3>Separated treatments from conditions</h3>
+              <p class="lang-en">Explicit interventions were moved into the new Medical Treatment &amp; Prevention domain.</p>
+              <p class="lang-zh">明確的臨床介入處置遷入新的「醫療處置與預防」領域。</p>
+              <p class="revision-note">
+                <span aria-hidden="true">•</span>
+                <span class="lang-en">After the data set expanded, I discovered that some terms belong to another category. Making a new category can categorize the terms better.</span>
+                <span class="lang-zh">資料集擴充後，我發現部分術語實際屬於另一個類別。新增類別能更準確地分類這些術語。</span>
+              </p>
+            </div>
+          </li>
+          <li>
+            <span>v1.6</span>
+            <div>
+              <h3>Aligned domain names and treatment criteria</h3>
+              <p class="lang-en">Domain names were aligned with the Word Codebook. Assessment and monitoring concepts remain under Medical Treatment &amp; Prevention when the term names a clinical action.</p>
+              <p class="lang-zh">領域名稱現與 Word 碼簿一致；當術語所指為臨床行動時，評估與監測概念歸入「醫療處置與預防」。</p>
+              <p class="revision-note">
+                <span aria-hidden="true">•</span>
+                <span class="lang-en">I altered the domain names, definitions, and decision rules so that the names are more accurate and the definitions and rules are more elaborated.</span>
+                <span class="lang-zh">我修訂了領域名稱、定義及判斷規則，使名稱更準確，定義與規則也更完整。</span>
+              </p>
+            </div>
+          </li>
+          <li>
+            <span>v1.8</span>
+            <div>
+              <h3>Aligned the public codebook with the Word document</h3>
+              <p class="lang-en">All seven domain definitions, decision rules, boundary examples, and category sources were aligned with the current Word codebook.</p>
+              <p class="lang-zh">七個領域的定義、判斷規則、邊界案例及領域來源均已依照最新 Word 碼簿更新。</p>
+              <p class="revision-note">
+                <span aria-hidden="true">•</span>
+                <span class="lang-en">Some small corrections make the codebook more precise, and additional sources support the definitions.</span>
+                <span class="lang-zh">少量修訂使碼簿更精確，新增來源則為定義提供依據。</span>
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <nav class="page-next" aria-label="Next page">
+        <span class="lang-en">Explore</span><span class="lang-zh">探索</span>
+        <a href="index.html#explorer">
+          <span class="lang-en">Return to the corpus explorer</span>
+          <span class="lang-zh">返回語料探索</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <span class="brand-mark small" aria-hidden="true">MF</span>
+        <p><span class="lang-en">A Translation Technology corpus project.</span><span class="lang-zh">翻譯科技課程語料專題。</span></p>
+      </div>
+      <p>
+        © 2026 ·
+        <a href="sources.html">
+          <span class="lang-en">Sources &amp; attribution</span>
+          <span class="lang-zh">資料來源與署名</span>
+        </a>
+      </p>
+    </footer>
+    <script src="data/corpus-data.js?v=corpus40"></script>
+    <script src="assets/codebook.js?v=corpus25"></script>
+    <script src="assets/common.js?v=corpus42"></script>
+  </body>
+</html>

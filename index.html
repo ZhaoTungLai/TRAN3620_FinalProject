@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7faf9" />
+    <meta
+      name="description"
+      content="A bilingual corpus explorer of military-connected medical terminology in English and Traditional Chinese."
+    />
+    <title>MedTerm Frontline | Corpus Explorer</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css?v=corpus47" />
+  </head>
+  <body data-page="explorer">
+    <a class="skip-link" href="#main">
+      <span class="lang-en">Skip to content</span>
+      <span class="lang-zh">跳至主要內容</span>
+    </a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="MedTerm Frontline home">
+        <span class="brand-mark" aria-hidden="true">MF</span>
+        <span class="brand-copy">
+          <strong>MedTerm<br />Frontline</strong>
+          <small>TRAN3620 // 26–27</small>
+        </span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="index.html" data-nav="explorer">
+          <span class="lang-en">Explorer</span><span class="lang-zh">語料探索</span>
+        </a>
+        <a href="codebook.html" data-nav="codebook">
+          <span class="lang-en">Codebook</span><span class="lang-zh">分類碼簿</span>
+        </a>
+        <a href="ai-use.html" data-nav="ai-use">
+          <span class="lang-en">AI use</span><span class="lang-zh">AI 使用</span>
+        </a>
+        <a href="sources.html" data-nav="sources">
+          <span class="lang-en">Sources</span><span class="lang-zh">資料來源</span>
+        </a>
+        <a href="learning-report.html" data-nav="learning-report">
+          <span class="lang-en">Learning Report</span><span class="lang-zh">學習報告</span>
+        </a>
+      </nav>
+
+      <button class="language-toggle" type="button" aria-label="Switch interface language">
+        <span class="lang-en">繁</span><span class="lang-zh">EN</span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="lang-en">Corpus study 01 / Military medicine</span>
+              <span class="lang-zh">語料研究 01／軍事醫療</span>
+            </p>
+            <h1 class="lang-en">Words that carry<br />the <em>wounded.</em></h1>
+            <h1 class="lang-zh">承載傷者的<br /><em>字詞。</em></h1>
+            <p class="hero-lede lang-en">
+              Explore every unique English–Traditional Chinese medical term that
+              passes the military-medicine filters across the supplied terminology
+              exports, cross-strait comparison, and eSaurus, with inline regional
+              and source-file alternatives where reliable records differ.
+            </p>
+            <p class="hero-lede lang-zh">
+              從使用者提供的術語匯出檔、兩岸對照資料與 eSaurus 收錄所有符合軍事醫療篩選條件的
+              不重複英漢醫學術語；若可靠來源記錄地區或來源檔差異，詞條會提供行內切換。
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#explorer">
+                <span class="lang-en">Open the corpus</span>
+                <span class="lang-zh">進入語料庫</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="Corpus overview">
+            <div class="panel-coordinate">
+              <span>FIELD NOTE / 2026R1</span>
+              <span>22.419°N&nbsp;&nbsp;114.207°E</span>
+            </div>
+            <div class="signal-lines" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="hero-metrics">
+              <div>
+                <strong id="heroTotal">1,007</strong>
+                <span class="lang-en">word entries</span>
+                <span class="lang-zh">個詞條</span>
+              </div>
+              <div>
+                <strong id="heroSourceRows">42,263</strong>
+                <span class="lang-en">source rows</span>
+                <span class="lang-zh">原始條目</span>
+              </div>
+              <div>
+                <strong>07</strong>
+                <span class="lang-en">care domains</span>
+                <span class="lang-zh">照護領域</span>
+              </div>
+              <div>
+                <strong>04</strong>
+                <span class="lang-en">term forms</span>
+                <span class="lang-zh">術語形式</span>
+              </div>
+              <div>
+                <strong id="heroRegional">42</strong>
+                <span class="lang-en">entries with regional variants</span>
+                <span class="lang-zh">含地區變體詞條</span>
+              </div>
+              <div>
+                <strong id="heroSourceVariants">143</strong>
+                <span class="lang-en">entries with source variants</span>
+                <span class="lang-zh">含其他譯法詞條</span>
+              </div>
+            </div>
+            <p class="panel-note lang-en">
+              Exhaustive filtered set · source IDs retained · search state saved in the URL
+            </p>
+            <p class="panel-note lang-zh">
+              完整篩選結果 · 保留原始編號 · 搜尋狀態可透過網址分享
+            </p>
+          </aside>
+        </div>
+        <div class="hero-rule" aria-hidden="true">
+          <span></span>
+          <span class="rule-label">MEDICAL LANGUAGE / TRANSLATION / OPERATIONS</span>
+        </div>
+      </section>
+
+      <section class="explorer-section" id="explorer">
+        <div class="section-heading">
+          <div>
+            <p class="section-index">01 / EXPLORER</p>
+            <h2 class="lang-en">Read the terminology network.</h2>
+            <h2 class="lang-zh">閱讀術語網絡。</h2>
+          </div>
+          <p class="section-intro lang-en">
+            Search the corpus, combine filters, and inspect the same filtered
+            set through linked views. Choose one visualization at a time;
+            the data grid always reflects the same selection.
+          </p>
+          <p class="section-intro lang-zh">
+            搜尋並組合篩選條件，透過互相連動的網絡圖、層級圖及分布圖，
+            檢視同一批術語。一次顯示一種視覺化，下方表格同步反映相同篩選。
+          </p>
+        </div>
+
+        <div class="explorer-toolbar" role="search" aria-label="Corpus filters">
+          <label class="search-field">
+            <span class="label-text">
+              <span class="lang-en">Search terms</span><span class="lang-zh">搜尋術語</span>
+            </span>
+            <span class="input-wrap">
+              <span aria-hidden="true">⌕</span>
+              <input
+                id="searchInput"
+                type="search"
+                autocomplete="off"
+                placeholder="Try: trauma, shock, 傷, 休克"
+              />
+              <kbd>/</kbd>
+            </span>
+          </label>
+
+          <label>
+            <span class="label-text">
+              <span class="lang-en">Domain</span><span class="lang-zh">領域</span>
+            </span>
+            <select id="categoryFilter">
+              <option value="all">All domains / 全部領域</option>
+              <option value="medical_treatment">Medical Treatment &amp; Prevention / 醫療處置與預防</option>
+              <option value="critical_care">Critical Illness / 危重症</option>
+              <option value="combat_casualty">Casualty / 戰傷</option>
+              <option value="infectious_disease">Infectious Disease / 傳染病</option>
+              <option value="psych_rehab">Psychological health / 心理健康</option>
+              <option value="environmental_injury">Environmental &amp; field injury / 環境與野外傷害</option>
+              <option value="cbrn_exposure">CBRN Exposure / 化生放核暴露</option>
+            </select>
+          </label>
+
+          <label>
+            <span class="label-text">
+              <span class="lang-en">Checked</span><span class="lang-zh">核對狀態</span>
+            </span>
+            <select id="checkedFilter">
+              <option value="all">Any / 全部</option>
+              <option value="yes">Checked / 已核對</option>
+              <option value="no">Pending human check / 待人工核對</option>
+            </select>
+          </label>
+
+          <label>
+            <span class="label-text">
+              <span class="lang-en">Term form</span><span class="lang-zh">術語形式</span>
+            </span>
+            <select id="formFilter">
+              <option value="all">All forms / 全部形式</option>
+              <option value="single_equivalent">Single equivalent / 單一詞</option>
+              <option value="synonym_set">Multiple equivalents / 多種譯法</option>
+              <option value="eponym_retained">Eponym / 人名</option>
+              <option value="hybrid_notation">Mixed notation / 混合符號</option>
+            </select>
+          </label>
+
+          <label>
+            <span class="label-text">
+              <span class="lang-en">Regional evidence</span><span class="lang-zh">地區詞證</span>
+            </span>
+            <select id="regionFilter">
+              <option value="all">All terms / 全部術語</option>
+              <option value="difference">Regional difference / 地區差異</option>
+              <option value="mainland">Mainland China / 中國大陸</option>
+              <option value="hong_kong">Hong Kong / 香港</option>
+              <option value="taiwan">Taiwan / 台灣</option>
+            </select>
+          </label>
+
+          <button class="reset-button" id="resetFilters" type="button">
+            <span aria-hidden="true">↺</span>
+            <span class="lang-en">Reset</span><span class="lang-zh">重設</span>
+          </button>
+        </div>
+
+        <div class="result-strip">
+          <p id="resultSummary" aria-live="polite">Loading corpus…</p>
+          <div class="active-filters" id="activeFilters"></div>
+          <button class="copy-button" id="copyView" type="button">
+            <span aria-hidden="true">⛓</span>
+            <span class="lang-en">Copy this view</span>
+            <span class="lang-zh">複製目前檢視</span>
+          </button>
+        </div>
+
+        <nav class="visualization-switcher" role="tablist" aria-label="Visualization views">
+          <button
+            class="visualization-tab active"
+            id="vizTabNetwork"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            aria-controls="networkPanel"
+            data-viz="network"
+          >
+            <span class="viz-tab-index">V.01</span>
+            <span>
+              <strong class="lang-en">Network</strong>
+              <strong class="lang-zh">關係網絡</strong>
+              <small class="lang-en">Domain relationships</small>
+              <small class="lang-zh">領域關係</small>
+            </span>
+          </button>
+          <button
+            class="visualization-tab"
+            id="vizTabMorphology"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="morphologyPanel"
+            data-viz="morphology"
+          >
+            <span class="viz-tab-index">V.02</span>
+            <span>
+              <strong class="lang-en">Morpheme lens</strong>
+              <strong class="lang-zh">中文構詞鏡</strong>
+              <small class="lang-en">Recurring Chinese patterns</small>
+              <small class="lang-zh">重複構詞模式</small>
+            </span>
+          </button>
+          <button
+            class="visualization-tab"
+            id="vizTabTree"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="treePanel"
+            data-viz="tree"
+          >
+            <span class="viz-tab-index">V.03</span>
+            <span>
+              <strong class="lang-en">Hierarchy</strong>
+              <strong class="lang-zh">層級分布</strong>
+              <small class="lang-en">Domain to term form</small>
+              <small class="lang-zh">領域至術語形式</small>
+            </span>
+          </button>
+        </nav>
+
+        <div class="visual-grid" id="visualGrid">
+          <article
+            class="chart-card network-card visual-panel"
+            id="networkPanel"
+            role="tabpanel"
+            aria-labelledby="vizTabNetwork"
+            data-viz="network"
+          >
+            <header class="chart-header">
+              <div>
+                <p class="chart-number">V.01 / RELATIONAL</p>
+                <h3 class="lang-en">Care domain ↔ term family</h3>
+                <h3 class="lang-zh">照護領域 ↔ 術語家族</h3>
+              </div>
+              <div class="chart-controls">
+                <label>
+                  <span>
+                    <span class="lang-en">Families</span><span class="lang-zh">術語家族</span>
+                  </span>
+                  <input id="familyCount" type="range" min="4" max="20" value="10" />
+                  <output id="familyCountValue" for="familyCount">10</output>
+                </label>
+                <label>
+                  <span>
+                    <span class="lang-en">Min. links</span><span class="lang-zh">最少連結</span>
+                  </span>
+                  <input id="minWeight" type="range" min="1" max="8" value="1" />
+                  <output id="minWeightValue" for="minWeight">1</output>
+                </label>
+              </div>
+            </header>
+            <div class="chart-stage network-stage">
+              <svg id="networkChart" role="img" aria-labelledby="networkTitle networkDesc"></svg>
+              <title id="networkTitle">Network of care domains and term families</title>
+              <desc id="networkDesc">
+                Weighted links connect military medical care domains to recurring
+                Chinese term families in the current filtered corpus.
+              </desc>
+              <div class="chart-tooltip" id="networkTooltip" role="status"></div>
+              <div class="network-empty empty-state" id="networkEmpty" hidden>
+                <span>∅</span>
+                <p class="lang-en">No connected terms in this view.</p>
+                <p class="lang-zh">此檢視沒有可連結的術語。</p>
+              </div>
+            </div>
+            <footer class="chart-footer">
+              <p class="lang-en">
+                Which Chinese term families connect the seven care domains? Click a
+                term-family node to filter by it; families overlap when a term
+                contains more than one clinical concept. Drag nodes to pin them.
+              </p>
+              <p class="lang-zh">
+                哪些中文術語家族橫跨七個照護領域？點按術語節點即可篩選，
+                同一術語含多個臨床概念時可同時屬於多個家族；亦可拖曳節點固定位置。
+              </p>
+              <button class="mini-button" id="resetNetwork" type="button">
+                <span class="lang-en">Reset layout</span><span class="lang-zh">重設圖形</span>
+              </button>
+            </footer>
+          </article>
+
+          <article
+            class="chart-card treemap-card visual-panel"
+            id="treePanel"
+            role="tabpanel"
+            aria-labelledby="vizTabTree"
+            data-viz="tree"
+            hidden
+          >
+            <header class="chart-header">
+              <div>
+                <p class="chart-number">V.03 / HIERARCHICAL</p>
+                <h3 class="lang-en">Domain → term form</h3>
+                <h3 class="lang-zh">領域 → 術語形式</h3>
+              </div>
+              <label class="compact-select">
+                <span class="sr-only">Treemap metric</span>
+                <select id="treeMetric">
+                  <option value="count">Entries / 條目數</option>
+                  <option value="share">Share within domain / 領域內比例</option>
+                </select>
+              </label>
+            </header>
+            <div class="chart-stage treemap-stage">
+              <div class="treemap" id="treemapChart"></div>
+              <div class="treemap-empty empty-state" id="treemapEmpty" hidden>
+                <span>∅</span>
+                <p class="lang-en">No terms in this view.</p>
+                <p class="lang-zh">此檢視沒有術語。</p>
+              </div>
+            </div>
+            <footer class="chart-footer">
+              <p class="lang-en">
+                How is each military-medicine domain distributed across Chinese
+                term forms? Click a block to narrow both charts and the table.
+              </p>
+              <p class="lang-zh">
+                各軍事醫療領域如何分布於不同中文術語形式？點按區塊可同步收窄圖表與表格。
+              </p>
+            </footer>
+          </article>
+
+          <article
+            class="chart-card morphology-card visual-panel"
+            id="morphologyPanel"
+            role="tabpanel"
+            aria-labelledby="vizTabMorphology"
+            data-viz="morphology"
+            hidden
+          >
+            <header class="chart-header">
+              <div>
+                <p class="chart-number">V.02 / MORPHOLOGY</p>
+                <h3 class="lang-en">How Chinese patterns recur</h3>
+                <h3 class="lang-zh">中文構詞模式如何重複</h3>
+                <p class="chart-question lang-en">
+                  Which Chinese word-formation patterns recur in the filtered corpus, and how frequently do they occur?
+                </p>
+                <p class="chart-question lang-zh">
+                  目前的篩選語料中，哪些中文構詞模式會重複出現，出現頻率又是多少？
+                </p>
+              </div>
+              <p class="chart-hint">
+                <span class="lang-en">Context-screened patterns</span>
+                <span class="lang-zh">按語境篩選的模式</span>
+              </p>
+            </header>
+            <div class="chart-stage morphology-stage">
+              <div class="morphology-layout" id="morphologyLayout">
+                <section class="morphology-ranking" aria-labelledby="morphologyRankingTitle">
+                  <div class="morphology-ranking-head">
+                    <div>
+                      <p class="section-index">CURRENT FILTER</p>
+                      <h4 id="morphologyRankingTitle">
+                        <span class="lang-en">Pattern frequency</span>
+                        <span class="lang-zh">模式出現頻率</span>
+                      </h4>
+                    </div>
+                    <strong id="morphologyTotal" class="tabular-nums">0</strong>
+                  </div>
+                  <div
+                    class="morphology-bars"
+                    id="morphologyBars"
+                    role="listbox"
+                    aria-label="Chinese morphological patterns"
+                  ></div>
+                </section>
+                <section
+                  class="morphology-detail"
+                  id="morphologyDetail"
+                  aria-live="polite"
+                  aria-label="Selected pattern detail"
+                ></section>
+              </div>
+              <div class="morphology-empty empty-state" id="morphologyEmpty" hidden>
+                <span>∅</span>
+                <p class="lang-en">No Chinese terms in this view.</p>
+                <p class="lang-zh">此檢視沒有中文術語。</p>
+              </div>
+            </div>
+            <footer class="chart-footer">
+              <p class="lang-en">
+                Counts show entries retained by each pattern’s context rule, not
+                every occurrence of its character. Raw, retained, and excluded
+                totals appear beside every selected pattern.
+              </p>
+              <p class="lang-zh">
+                數字只計入符合該模式語境規則的詞條，而非所有含相同字元的詞條。
+                選取模式後會顯示字面符合、保留及排除的數量。
+              </p>
+            </footer>
+          </article>
+        </div>
+
+        <article class="data-panel">
+          <header class="data-panel-header">
+            <div>
+              <p class="chart-number">04 / DATA GRID</p>
+              <h2 class="lang-en">The evidence table</h2>
+              <h2 class="lang-zh">資料明細</h2>
+            </div>
+            <div class="data-actions">
+              <span id="tableCount">0 rows</span>
+              <button class="button button-outline" id="exportCsv" type="button">
+                <span class="lang-en">Export filtered CSV</span>
+                <span class="lang-zh">匯出篩選 CSV</span>
+                <span aria-hidden="true">↓</span>
+              </button>
+            </div>
+          </header>
+          <div class="table-wrap">
+            <table id="termTable">
+              <thead>
+                <tr>
+                  <th data-sort="source_text" scope="col">
+                    <span class="lang-en">English source term</span>
+                    <span class="lang-zh">英文原文術語</span>
+                    <span class="sort-icon" aria-hidden="true"></span>
+                  </th>
+                  <th data-sort="target_text" scope="col">
+                    <span class="lang-en">Traditional Chinese</span>
+                    <span class="lang-zh">中文術語</span>
+                    <span class="sort-icon" aria-hidden="true"></span>
+                  </th>
+                  <th data-sort="category" scope="col">
+                    <span class="lang-en">Domain</span><span class="lang-zh">領域</span>
+                    <span class="sort-icon" aria-hidden="true"></span>
+                  </th>
+                  <th data-sort="translation_form" scope="col">
+                    <span class="lang-en">Form</span><span class="lang-zh">形式</span>
+                    <span class="sort-icon" aria-hidden="true"></span>
+                  </th>
+                  <th data-sort="human_checked" scope="col">
+                    <span class="lang-en">Human check</span><span class="lang-zh">人工核對</span>
+                    <span class="sort-icon" aria-hidden="true"></span>
+                  </th>
+                  <th data-sort="source_id" scope="col">
+                    <span class="lang-en">Source ID</span><span class="lang-zh">來源編號</span>
+                    <span class="sort-icon" aria-hidden="true"></span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="termTableBody"></tbody>
+            </table>
+            <div class="table-empty empty-state" id="tableEmpty" hidden>
+              <span>∅</span>
+              <h3 class="lang-en">No terms match this combination.</h3>
+              <h3 class="lang-zh">沒有符合目前組合的術語。</h3>
+              <button class="text-link" id="clearEmpty" type="button">
+                <span class="lang-en">Clear all filters</span>
+                <span class="lang-zh">清除所有篩選</span>
+              </button>
+            </div>
+          </div>
+          <footer class="table-footer">
+            <p id="pageSummary"></p>
+            <div class="pagination" id="pagination"></div>
+          </footer>
+        </article>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <span class="brand-mark small" aria-hidden="true">MF</span>
+        <p>
+          <span class="lang-en">A Translation Technology corpus project.</span>
+          <span class="lang-zh">翻譯科技課程語料專題。</span>
+        </p>
+      </div>
+      <p>
+        © 2026 ·
+        <a href="sources.html">
+          <span class="lang-en">Sources &amp; attribution</span>
+          <span class="lang-zh">資料來源與署名</span>
+        </a>
+      </p>
+    </footer>
+
+    <noscript>
+      <div class="noscript">
+        This explorer requires JavaScript to load and filter the corpus.
+        此語料探索器需要 JavaScript 才能載入與篩選資料。
+      </div>
+    </noscript>
+
+    <script src="data/corpus-data.js?v=corpus40"></script>
+    <script src="assets/common.js?v=corpus42"></script>
+    <script src="assets/explorer.js?v=corpus49"></script>
+  </body>
+</html>

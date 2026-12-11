@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="AI use declaration for the MedTerm Frontline corpus explorer."
+    />
+    <title>AI Use Declaration | MedTerm Frontline</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css?v=corpus47" />
+  </head>
+  <body data-page="ai-use">
+    <a class="skip-link" href="#main">
+      <span class="lang-en">Skip to content</span>
+      <span class="lang-zh">跳至主要內容</span>
+    </a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="MedTerm Frontline home">
+        <span class="brand-mark" aria-hidden="true">MF</span>
+        <span class="brand-copy">
+          <strong>MedTerm<br />Frontline</strong>
+          <small>TRAN3620 // 26–27</small>
+        </span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="index.html" data-nav="explorer">
+          <span class="lang-en">Explorer</span><span class="lang-zh">語料探索</span>
+        </a>
+        <a href="codebook.html" data-nav="codebook">
+          <span class="lang-en">Codebook</span><span class="lang-zh">分類碼簿</span>
+        </a>
+        <a href="ai-use.html" data-nav="ai-use">
+          <span class="lang-en">AI use</span><span class="lang-zh">AI 使用</span>
+        </a>
+        <a href="sources.html" data-nav="sources">
+          <span class="lang-en">Sources</span><span class="lang-zh">資料來源</span>
+        </a>
+        <a href="learning-report.html" data-nav="learning-report">
+          <span class="lang-en">Learning Report</span><span class="lang-zh">學習報告</span>
+        </a>
+      </nav>
+
+      <button class="language-toggle" type="button" aria-label="Switch interface language">
+        <span class="lang-en">繁</span><span class="lang-zh">EN</span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="page-hero compact-hero declaration-hero">
+        <p class="eyebrow">AI USE DECLARATION</p>
+        <h1 class="lang-en">How AI contributed.</h1>
+        <h1 class="lang-zh">AI 的使用方式。</h1>
+        <p class="page-lede lang-en">
+          This page records the AI tool and model used, the work requested, the
+          work completed by hand, an effective prompt, and a concrete error found
+          during the project.
+        </p>
+        <p class="page-lede lang-zh">
+          本頁記錄專題使用的 AI 工具與模型、交由 AI 完成的工作、由人工完成的工作、一個有效提示，
+          以及專題中發現的一個具體錯誤。
+        </p>
+      </section>
+
+      <section class="content-section">
+        <div class="declaration-grid">
+          <article class="declaration-card lead-card">
+            <p class="section-index">
+              <span class="lang-en">Tool and model</span>
+              <span class="lang-zh">工具與模型</span>
+            </p>
+            <h2>Codex</h2>
+            <p class="lang-en">
+              AI tool: Codex<br />
+              Underlying LLM: DeepSeek V4.1 Flash
+            </p>
+            <p class="lang-zh">
+              AI 工具：Codex<br />
+              底層大型語言模型：DeepSeek V4.1 Flash
+            </p>
+          </article>
+
+          <article class="declaration-card">
+            <p class="section-index">
+              <span class="lang-en">What I asked AI to do</span>
+              <span class="lang-zh">要求 AI 完成的工作</span>
+            </p>
+            <p class="lang-en">
+              I asked AI to clean data, write code, build the website, draft a
+              codebook, categorise the terms, and generate an interactive
+              visualisation.
+            </p>
+            <p class="lang-zh">
+              我要求 AI 清理資料、撰寫程式、建立網站、草擬分類碼簿、為術語分類，
+              以及製作互動式視覺化。
+            </p>
+          </article>
+
+          <article class="declaration-card">
+            <p class="section-index">
+              <span class="lang-en">What I did myself</span>
+              <span class="lang-zh">由我完成的工作</span>
+            </p>
+            <p class="lang-en">
+              I collected the data, rewrote the definitions in the codebook, and
+              checked the term entries by hand.
+            </p>
+            <p class="lang-zh">
+              我負責收集資料、改寫分類碼簿中的定義，並親自核對術語條目。
+            </p>
+          </article>
+        </div>
+
+        <div class="prompt-section">
+          <div class="section-heading narrow">
+            <div>
+              <p class="section-index">
+                <span class="lang-en">Prompt example</span>
+                <span class="lang-zh">提示示例</span>
+              </p>
+              <h2 class="lang-en">A prompt that worked well</h2>
+              <h2 class="lang-zh">一個有效提示</h2>
+            </div>
+          </div>
+          <div class="prompt-pair">
+            <article>
+              <span>PROMPT 01</span>
+              <blockquote>
+                “I want some more interactive visualisations. It would be good if
+                you could show one interactive visualisation and the data grid on
+                the main page, and there are buttons that I can click to change
+                and see the different interactive visualisations.”
+              </blockquote>
+              <p class="lang-en">
+                The request was effective because it identified the main-page
+                layout, the interaction method, and the content that should remain
+                visible.
+              </p>
+              <p class="lang-zh">
+                這個要求明確指出主頁版面、互動方式，以及應該持續顯示的內容。
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="ai-failure">
+          <p class="section-index">
+            <span class="lang-en">What AI got wrong</span>
+            <span class="lang-zh">AI 出錯之處</span>
+          </p>
+          <div class="failure-grid">
+            <div>
+              <span class="failure-tag">MISCLASSIFIED</span>
+              <h2><code>heat-stroke</code></h2>
+            </div>
+            <div>
+              <span class="failure-tag">MISCLASSIFIED</span>
+              <h2><code>frostbite</code></h2>
+            </div>
+            <div>
+              <span class="failure-tag">MISCLASSIFIED</span>
+              <h2><code>heat exhaustion</code></h2>
+            </div>
+          </div>
+          <p class="lang-en">
+            AI classified these unsuitable terms as CBRN Exposure, even though
+            they are environmental and field injuries rather than chemical,
+            biological, radiological, or nuclear exposure. I noticed the error
+            while checking the term entries by hand.
+          </p>
+          <p class="lang-zh">
+            AI 曾把這些不適合的術語歸入「化生放核暴露」，但它們其實屬於環境與戰地傷害，
+            並非化學、生物、放射性或核暴露。我在親自核對術語條目時發現了這個錯誤。
+          </p>
+        </div>
+      </section>
+
+      <nav class="page-next" aria-label="Next page">
+        <span class="lang-en">Next</span><span class="lang-zh">下一頁</span>
+        <a href="sources.html">
+          <span class="lang-en">Review sources and attribution</span>
+          <span class="lang-zh">查看資料來源與署名</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <span class="brand-mark small" aria-hidden="true">MF</span>
+        <p>
+          <span class="lang-en">A Translation Technology corpus project.</span>
+          <span class="lang-zh">翻譯科技課程語料專題。</span>
+        </p>
+      </div>
+      <p>
+        © 2026 ·
+        <a href="sources.html">
+          <span class="lang-en">Sources &amp; attribution</span>
+          <span class="lang-zh">資料來源與署名</span>
+        </a>
+      </p>
+    </footer>
+    <script src="assets/common.js?v=corpus42"></script>
+  </body>
+</html>

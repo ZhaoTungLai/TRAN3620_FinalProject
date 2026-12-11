@@ -1,0 +1,10 @@
+.DS_Store
+.3mt_render*/
+.3mt_script_working.docx
+.chart-data-*/
+.codebook_render_current/
+.presentation-build/
+.presentation-output/
+__pycache__/
+*.py[cod]
+archive/

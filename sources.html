@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7faf9" />
+    <meta
+      name="description"
+      content="Sources, methodology notes, and attribution for the MedTerm Frontline corpus."
+    />
+    <title>Sources &amp; Attribution | MedTerm Frontline</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css?v=corpus47" />
+  </head>
+  <body data-page="sources">
+    <a class="skip-link" href="#main">
+      <span class="lang-en">Skip to content</span><span class="lang-zh">跳至主要內容</span>
+    </a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="MedTerm Frontline home">
+        <span class="brand-mark" aria-hidden="true">MF</span>
+        <span class="brand-copy"><strong>MedTerm<br />Frontline</strong><small>TRAN3620 // 26–27</small></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="index.html" data-nav="explorer"><span class="lang-en">Explorer</span><span class="lang-zh">語料探索</span></a>
+        <a href="codebook.html" data-nav="codebook"><span class="lang-en">Codebook</span><span class="lang-zh">分類碼簿</span></a>
+        <a href="ai-use.html" data-nav="ai-use"><span class="lang-en">AI use</span><span class="lang-zh">AI 使用</span></a>
+        <a href="sources.html" data-nav="sources"><span class="lang-en">Sources</span><span class="lang-zh">資料來源</span></a>
+        <a href="learning-report.html" data-nav="learning-report"><span class="lang-en">Learning Report</span><span class="lang-zh">學習報告</span></a>
+      </nav>
+      <button class="language-toggle" type="button" aria-label="Switch interface language">
+        <span class="lang-en">繁</span><span class="lang-zh">EN</span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="page-hero compact-hero">
+        <p class="eyebrow">04 / SOURCES &amp; METHOD NOTES</p>
+        <h1 class="lang-en">Keep the trail visible.</h1>
+        <h1 class="lang-zh">讓資料脈絡清楚可見。</h1>
+        <p class="page-lede lang-en">
+          The website does not treat a chart as evidence without provenance.
+          Every row retains its source file, row number, term ID, and collection
+          date; the build script records the filters and source provenance.
+        </p>
+        <p class="page-lede lang-zh">
+          網站不以缺乏來源的圖表作為證據。每條資料保留來源檔、列號、術語編號與擷取日期；
+          抽樣程式亦記錄篩選條件與種子。
+        </p>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading narrow">
+          <div>
+            <p class="section-index">A / PRIMARY CORPUS</p>
+            <h2 class="lang-en">Supplied terminology export</h2>
+            <h2 class="lang-zh">使用者提供的術語匯出檔</h2>
+          </div>
+        </div>
+
+        <article class="source-card primary-source">
+          <div class="source-card-index">01</div>
+          <div>
+            <h2>Medical, laboratory, cross-strait, and pathology ODS exports</h2>
+            <p class="lang-en">
+              Seven terminology files supplied by the user: four medical exports,
+              one medical-laboratory export, one Taiwan/Mainland comparison, and
+              one pathology export:
+              <code>醫學名詞壓縮檔_0.ods</code> through
+              <code>醫學名詞壓縮檔_3.ods</code>, plus
+              <code>醫學名詞-醫事檢驗名詞壓縮檔_0.ods</code> and
+              <code>兩岸對照名詞-醫學壓縮檔_0.ods</code> and
+              <code>病理學名詞壓縮檔_0.ods</code>. The comparison file
+              adds <code>中國大陸譯名</code> beside the Taiwan
+              <code>中文名稱</code>.
+            </p>
+            <p class="lang-zh">
+              使用者提供的七個術語檔案：四個醫學名詞檔、一個醫事檢驗名詞檔、一個兩岸對照檔及一個病理學名詞檔：
+              <code>醫學名詞壓縮檔_0.ods</code> 至
+              <code>醫學名詞壓縮檔_3.ods</code>、
+              <code>醫學名詞-醫事檢驗名詞壓縮檔_0.ods</code> 與
+              <code>兩岸對照名詞-醫學壓縮檔_0.ods</code> 及
+              <code>病理學名詞壓縮檔_0.ods</code>。兩岸對照檔在台灣
+              <code>中文名稱</code> 之外，另列 <code>中國大陸譯名</code>。
+            </p>
+            <dl class="source-facts">
+              <div><dt>Rows</dt><dd>42,263 non-empty rows / 42,263 條非空資料列</dd></div>
+              <div><dt>Unique English terms</dt><dd>40,714 after normalization / 正規化後 40,714 條</dd></div>
+              <div><dt>Source updates</dt><dd>17 January 2023, 7 January 2020, 24 July 2017, and 26 November 2012 / 2023 年 1 月 17 日、2020 年 1 月 7 日、2017 年 7 月 24 日及 2012 年 11 月 26 日</dd></div>
+              <div><dt>Retrieved</dt><dd>26 November 2026 / 2026 年 11 月 26 日</dd></div>
+              <div><dt>Fields retained</dt><dd>ID, source term, Taiwan/Mainland forms, file, row, date / 編號、原文、台灣／大陸譯名、檔名、列號、日期</dd></div>
+              <div><dt>Source variants</dt><dd>159 entries have different Chinese forms in overlapping files / 159 個詞條在重疊來源檔中有不同中文形式</dd></div>
+              <div><dt>Additional ODS variants</dt><dd>15,976 psychology rows checked; 25 existing entries matched / 核對 15,976 條心理學資料列；25 個現有詞條符合</dd></div>
+            </dl>
+            <p class="lang-en">
+              The export format and numeric IDs are consistent with a terminology
+              lookup workflow, but the supplied archive itself does not contain a
+              publisher statement. The site therefore preserves the file names
+              and IDs and does not claim a license it has not verified. Check the
+              relevant repository terms before public redistribution.
+            </p>
+            <p class="lang-zh">
+              匯出格式及數字編號符合術語查詢工作流程，但附件本身沒有出版者聲明。
+              因此網站保留檔名與編號，並不宣稱未經核實的授權。公開發布前應查核相關資料庫的
+              使用條款。
+            </p>
+            <div class="source-links">
+              <a href="https://terms.naer.edu.tw/" target="_blank" rel="noreferrer">National Academy for Educational Research terminology site ↗</a>
+              <a href="data/corpus.csv">Download corpus CSV / 下載語料 CSV ↓</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="rule-callout">
+          <p class="section-index">TERM SCOPE</p>
+          <p class="lang-en">
+            All displayed word entries come only from the seven primary ODS files or
+            from eSaurus. The psychology exports are variant-only sources: they add
+            translations to matching entries but never create new entries. Different
+            source-file translations and regional variants remain attached to one
+            English entry.
+          </p>
+          <p class="lang-zh">
+            所有展示中的英文詞條僅取自七個主要 ODS 檔或 eSaurus。心理學匯出檔只補充譯法，
+            不會新增詞條；來源檔譯法及地區譯法均附加於同一個英文詞條。
+          </p>
+        </div>
+
+        <div class="section-heading narrow spaced-heading">
+          <div>
+            <p class="section-index">B / COMPARATIVE RESOURCES</p>
+            <h2 class="lang-en">Related sources and background</h2>
+            <h2 class="lang-zh">相關來源與背景資料</h2>
+          </div>
+        </div>
+
+        <div class="source-grid">
+          <article class="source-card">
+            <div class="source-card-index">02</div>
+            <div>
+              <h2>ParaMed</h2>
+              <p class="lang-en">A bilingual medical terminology resource suggested for comparison. It is cited here as background and a possible extension; no corpus entry is drawn from ParaMed.</p>
+              <p class="lang-zh">作為比較之用的雙語醫學術語資源。此處僅列為背景與日後擴充方向；語料沒有條目取自 ParaMed。</p>
+              <a class="source-link" href="https://github.com/boxiangliu/ParaMed" target="_blank" rel="noreferrer">github.com/boxiangliu/ParaMed ↗</a>
+            </div>
+          </article>
+          <article class="source-card">
+            <div class="source-card-index">03</div>
+            <div>
+              <h2>Taiwan/Mainland comparison terminology</h2>
+              <p class="lang-en">The supplied <code>兩岸對照名詞-醫學壓縮檔_0.ods</code> contains 885 rows pairing a Taiwan Chinese form with a Mainland Chinese form. Ten terms with a clear frontline or operational-care rationale were selected after review; five add corpus entries and five add regional evidence to existing entries. Unrelated rows and broad keyword false matches were excluded.</p>
+              <p class="lang-zh">使用者提供的 <code>兩岸對照名詞-醫學壓縮檔_0.ods</code> 共 885 列，每列並列台灣中文名稱與中國大陸譯名。經審核後，只選出 10 個與前線或作業醫療明確相關的術語；其中 5 個新增詞條，5 個為原有詞條補充地區詞證。無關資料列及寬鬆關鍵詞誤配均已排除。</p>
+              <a class="source-link" href="https://terms.naer.edu.tw/" target="_blank" rel="noreferrer">National Academy for Educational Research terminology site ↗</a>
+              <p class="source-meta">ODS updated 2017-07-24 · Taiwan/Mainland evidence layer</p>
+            </div>
+          </article>
+          <article class="source-card">
+            <div class="source-card-index">04</div>
+            <div>
+              <h2>Pathology terminology subset</h2>
+              <p class="lang-en">The supplied <code>病理學名詞壓縮檔_0.ods</code> contains 7,283 pathology entries. After reviewing the file against the glossary scope, 27 terms with an explicit military, ballistic, chemical, radiological, or deployment-environment rationale were selected. Two already existed under other sources; 25 add unique corpus entries. Other overlapping rows also provide alternative Chinese wording for existing entries, shown as source tabs. Generic pathology, typographical variants, and unrelated toxicology rows were excluded.</p>
+              <p class="lang-zh">使用者提供的 <code>病理學名詞壓縮檔_0.ods</code> 共 7,283 條病理術語。經對照本詞彙庫範圍後，選出 27 個具有明確軍事、彈道傷、化學、輻射或部署環境理據的術語；其中 2 個已見於其他來源，25 個新增為唯一詞條。其他重疊資料列亦為現有詞條提供不同中文譯法，並以來源分頁呈現。一般病理、錯字變體及無關毒理資料列均已排除。</p>
+              <a class="source-link" href="https://terms.naer.edu.tw/" target="_blank" rel="noreferrer">National Academy for Educational Research terminology site ↗</a>
+              <p class="source-meta">ODS updated 2012-11-26 · curated military pathology subset</p>
+            </div>
+          </article>
+          <article class="source-card">
+            <div class="source-card-index">05</div>
+            <div>
+              <h2>Psychology translation variants</h2>
+              <p class="lang-en">The supplied <code>心理學名詞壓縮檔_0.ods</code> and <code>心理學名詞壓縮檔_1.ods</code> contain 11,085 psychology rows, while <code>心理學名詞-兩岸心理學名詞壓縮檔_0.ods</code> contains 4,891 Taiwan/Mainland comparison rows. Exact normalized English matching found 25 existing corpus entries. New forms are attached as source or regional variants only; unmatched records do not create entries.</p>
+              <p class="lang-zh">使用者提供的 <code>心理學名詞壓縮檔_0.ods</code> 與 <code>心理學名詞壓縮檔_1.ods</code> 共 11,085 列；<code>心理學名詞-兩岸心理學名詞壓縮檔_0.ods</code> 另有 4,891 列台灣／大陸對照。經正規化英文完全比對，共有 25 個現有詞條符合；新譯法只作來源或地區變體，未符合的資料不會新增詞條。</p>
+              <a class="source-link" href="https://terms.naer.edu.tw/" target="_blank" rel="noreferrer">National Academy for Educational Research terminology site ↗</a>
+              <p class="source-meta">ODS updated 2023-01-17 and 2017-08-18 · variant-only evidence</p>
+            </div>
+          </article>
+          <article class="source-card">
+            <div class="source-card-index">06</div>
+            <div>
+              <h2>eSaurus regional terminology</h2>
+              <p class="lang-en">A physician-compiled English–Chinese medical dictionary that records standardized and widely used forms for Mainland China, Hong Kong, and Taiwan. All 2,253 public entries were checked; 99 matched the military-medicine filters before cross-strait evidence was merged. The current corpus has 53 entries with documented regional differences and inline tabs.</p>
+              <p class="lang-zh">由醫生編纂的英漢醫學詞典，記錄中國大陸、香港與台灣的規範詞及廣泛用法。網站核對全部 2,253 條公開資料；在合併兩岸對照資料前，有 99 條符合軍事醫療篩選。目前語料有 53 個詞條具文件記錄的地區差異，並使用行內分頁。</p>
+              <a class="source-link" href="https://esaurus.org" target="_blank" rel="noreferrer">esaurus.org ↗</a>
+              <p class="source-meta">Retrieved 2026-11-25 · regional evidence layer</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-heading narrow spaced-heading">
+          <div>
+            <p class="section-index">C / CODEBOOK SOURCES</p>
+            <h2 class="lang-en">Sources used in the domain codebook</h2>
+            <h2 class="lang-zh">分類碼簿各領域的來源</h2>
+          </div>
+        </div>
+
+        <div class="source-grid">
+          <article class="source-card">
+            <div class="source-card-index">01</div>
+            <div>
+              <h2>Medical Treatment &amp; Prevention</h2>
+              <p>Kisling, Lisa, and Joe Das. 2023. “Prevention Strategies.” National Library of Medicine. StatPearls Publishing. August 1, 2023.</p>
+              <a class="source-link" href="https://www.ncbi.nlm.nih.gov/books/NBK537222/" target="_blank" rel="noreferrer">Prevention Strategies ↗</a>
+              <p>“Treatment Definition.” n.d. Hsc.Unm.Edu. Accessed December 8, 2026.</p>
+              <a class="source-link" href="https://hsc.unm.edu/about/administrative-departments/privacy-office/treatment-definition.html" target="_blank" rel="noreferrer">Treatment Definition ↗</a>
+            </div>
+          </article>
+          <article class="source-card">
+            <div class="source-card-index">02</div>
+            <div>
+              <h2>CBRN Exposure</h2>
+              <p>Crown Copyright. n.d. “Chemical, Biological, Radiological &amp; Nuclear (CBRN) Threats.” National Protective Security Agency. Accessed December 8, 2026.</p>
+              <a class="source-link" href="https://www.npsa.gov.uk/national-security/explosives-weapons-cbrn/chemical-biological-radiological-nuclear" target="_blank" rel="noreferrer">CBRN Threats ↗</a>
+            </div>
+          </article>
+          <article class="source-card">
+            <div class="source-card-index">03</div>
+            <div>
+              <h2>Psychological health</h2>
+              <p>Cesur, Resul, Joseph J. Sabia, and Erdal Tekin. 2013. “The Psychological Costs of War: Military Combat and Mental Health.” <i>Journal of Health Economics</i> 32 (1): 51–65.</p>
+              <a class="source-link" href="https://doi.org/10.1016/j.jhealeco.2012.09.001" target="_blank" rel="noreferrer">Open DOI ↗</a>
+            </div>
+          </article>
+          <article class="source-card">
+            <div class="source-card-index">04</div>
+            <div>
+              <h2>Critical Illness</h2>
+              <p>Bennett, Kathryn A., Laura C. Robertson, and Mohammed Al-Haddad. 2016. “Recognizing the Critically Ill Patient.” <i>Anaesthesia &amp; Intensive Care Medicine</i> 17 (1): 1–4.</p>
+              <a class="source-link" href="https://doi.org/10.1016/j.mpaic.2015.10.001" target="_blank" rel="noreferrer">Open DOI ↗</a>
+            </div>
+          </article>
+          <article class="source-card">
+            <div class="source-card-index">05</div>
+            <div>
+              <h2>Environmental &amp; field injury</h2>
+              <p>A, Gianna. 2024. “Environmental Injury &amp; Illnesses — Lesson 4.” Advanced Medical Certification. June 2024.</p>
+              <a class="source-link" href="https://advancedmedicalcertification.com/lesson/environmental-injury-and-illnesses-management-cpr-first-aid-online-handbook" target="_blank" rel="noreferrer">Environmental Injury &amp; Illnesses ↗</a>
+              <p>“Field Hazards.” <i>Environmental Health &amp; Safety</i>. University of California, Santa Barbara. 2026.</p>
+              <a class="source-link" href="https://www.ehs.ucsb.edu/programs-services/field-research-safety/field-hazards" target="_blank" rel="noreferrer">Field Hazards ↗</a>
+            </div>
+          </article>
+          <article class="source-card">
+            <div class="source-card-index">06</div>
+            <div>
+              <h2>Casualty</h2>
+              <p>Shrader, Charles R. “Casualties.” In <i>The Oxford Companion to American Military History</i>. Oxford University Press, 2000.</p>
+              <a class="source-link" href="https://www.oxfordreference.com/view/10.1093/acref/9780195071986.001.0001/acref-9780195071986-e-0151" target="_blank" rel="noreferrer">Oxford Reference: Casualties ↗</a>
+              <p>Oxford Dictionaries. “Battle Casualty.” In <i>The Oxford Essential Dictionary of the U.S. Military</i>. Oxford University Press, 2001.</p>
+              <a class="source-link" href="https://www.oxfordreference.com/view/10.1093/acref/9780199891580.001.0001/acref-9780199891580-e-887" target="_blank" rel="noreferrer">Oxford Reference: Battle Casualty ↗</a>
+            </div>
+          </article>
+          <article class="source-card">
+            <div class="source-card-index">07</div>
+            <div>
+              <h2>Infectious Disease</h2>
+              <p>Lackie, John. “Infectious Diseases.” In <i>A Dictionary of Biomedicine</i>, edited by Brian Nation. Oxford University Press.</p>
+              <a class="source-link" href="https://www.oxfordreference.com/view/10.1093/acref/9780191829116.001.0001/acref-9780191829116-e-4791" target="_blank" rel="noreferrer">Oxford Reference: Infectious Diseases ↗</a>
+              <p>Geddes, A. 2001. “Infectious Diseases.” In <i>The Oxford Companion to Medicine</i>. Oxford University Press. Retrieved December 9, 2026.</p>
+              <a class="source-link" href="https://www.oxfordreference.com/view/10.1093/acref/9780192629500.001.0001/acref-9780192629500-e-259" target="_blank" rel="noreferrer">Oxford Reference: Medicine ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="rule-callout">
+          <p class="section-index">REPRODUCIBILITY</p>
+          <p class="lang-en">
+            Run <code>python3 scripts/collect_psychology_variants.py</code> after changing an additional translation source. It writes <code>data/additional_translations.json</code> containing only forms that match existing English entries. Then run <code>python3 scripts/build_data.py</code>. The build reads the primary ODS exports, applies the military filters, merges eSaurus and variant-only evidence, and writes <code>data/corpus.json</code>, <code>data/corpus.csv</code>, <code>data/corpus-data.js</code>, and <code>data/regional_glossary.json</code>. Run <code>python3 scripts/fetch_esaurus.py</code> first if refreshing the public regional source.
+          </p>
+          <p class="lang-zh">
+            更新附加翻譯來源後，先執行 <code>python3 scripts/collect_psychology_variants.py</code>，
+            產生只包含現有英文詞條譯法的 <code>data/additional_translations.json</code>，再執行建置程式。
+            程式會套用軍事醫療篩選、合併 eSaurus 與附加譯法，並輸出
+            <code>data/corpus.json</code>、<code>data/corpus.csv</code>、<code>data/corpus-data.js</code> 與
+            <code>data/regional_glossary.json</code>。如要更新 eSaurus 地區資料，先執行
+            <code>python3 scripts/fetch_esaurus.py</code>。
+          </p>
+        </div>
+      </section>
+
+      <nav class="page-next" aria-label="Back to explorer">
+        <span class="lang-en">Explore</span><span class="lang-zh">開始探索</span>
+        <a href="index.html">
+          <span class="lang-en">Return to the corpus</span>
+          <span class="lang-zh">返回語料庫</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <span class="brand-mark small" aria-hidden="true">MF</span>
+        <p><span class="lang-en">A Translation Technology corpus project.</span><span class="lang-zh">翻譯科技課程語料專題。</span></p>
+      </div>
+      <p>© 2026 · MedTerm Frontline</p>
+    </footer>
+    <script src="assets/common.js?v=corpus42"></script>
+  </body>
+</html>

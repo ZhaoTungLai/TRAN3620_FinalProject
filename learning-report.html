@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7faf9" />
+    <meta
+      name="description"
+      content="Learning report for the MedTerm Frontline military-connected medical terminology corpus."
+    />
+    <title>Learning Report | MedTerm Frontline</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css?v=corpus47" />
+  </head>
+  <body data-page="learning-report">
+    <a class="skip-link" href="#main">
+      <span class="lang-en">Skip to content</span><span class="lang-zh">跳至主要內容</span>
+    </a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="MedTerm Frontline home">
+        <span class="brand-mark" aria-hidden="true">MF</span>
+        <span class="brand-copy"><strong>MedTerm<br />Frontline</strong><small>TRAN3620 // 26–27</small></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="index.html" data-nav="explorer"><span class="lang-en">Explorer</span><span class="lang-zh">語料探索</span></a>
+        <a href="codebook.html" data-nav="codebook"><span class="lang-en">Codebook</span><span class="lang-zh">分類碼簿</span></a>
+        <a href="ai-use.html" data-nav="ai-use"><span class="lang-en">AI use</span><span class="lang-zh">AI 使用</span></a>
+        <a href="sources.html" data-nav="sources"><span class="lang-en">Sources</span><span class="lang-zh">資料來源</span></a>
+        <a href="learning-report.html" data-nav="learning-report"><span class="lang-en">Learning Report</span><span class="lang-zh">學習報告</span></a>
+      </nav>
+      <button class="language-toggle" type="button" aria-label="Switch interface language">
+        <span class="lang-en">繁</span><span class="lang-zh">EN</span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="page-hero report-hero">
+        <p class="eyebrow">05 / LEARNING REPORT</p>
+        <h1 class="lang-en">Learning Report</h1>
+        <h1 class="lang-zh">學習報告</h1>
+      </section>
+
+      <div class="report-layout">
+        <aside class="report-toc">
+          <p class="section-index">CONTENTS</p>
+          <nav aria-label="Report contents">
+            <a href="#origin"><span>01</span> Origin:</a>
+            <a href="#background"><span>02</span> Background</a>
+            <a href="#gap"><span>03</span> Gap</a>
+            <a href="#questions"><span>04</span> Questions</a>
+            <a href="#method"><span>05</span> Method</a>
+            <a href="#analysis"><span>06</span> Analysis</a>
+            <a href="#conclusion"><span>07</span> Conclusion</a>
+            <a href="#reflection"><span>08</span> Reflection</a>
+          </nav>
+        </aside>
+
+        <article class="report-body">
+          <section class="report-section" id="origin">
+            <p class="report-number">01</p>
+            <h2>1. Origin:</h2>
+            <p>
+              This topic is inspired by my Final Year Project, where the main
+              character was a combat nurse, and the story also depicted some
+              surgical performance scenes. The story intrigued me and made me
+              curious about both the military field and the medical field.
+            </p>
+          </section>
+
+          <section class="report-section" id="background">
+            <p class="report-number">02</p>
+            <h2>2. Background</h2>
+            <p>
+              As a translator, after reading the story, I depicted scenarios in
+              my mind. Such as translating books that contain medical terms,
+              translating medical-related documents, interpreting at conferences
+              about medical support in the military field, and more. A dedicated
+              glossary for professional terms would make translation more
+              accurate and faster.
+            </p>
+          </section>
+
+          <section class="report-section" id="gap">
+            <p class="report-number">03</p>
+            <h2>3. Gap</h2>
+            <p>
+              No English-Chinese glossary specified for military medical terms
+              was found. While English-Chinese medical glossaries are available,
+              their datasets are large and do not let users filter terms by a
+              specific area. Showing the need for medical glossaries in specific
+              areas.
+            </p>
+          </section>
+
+          <section class="report-section" id="questions">
+            <p class="report-number">04</p>
+            <h2>4. Questions</h2>
+            <p>
+              For this website, I wanted to answer a few questions: In the
+              military medical area, which domain of terms is the most
+              frequently used? What is the typical translation of frequently
+              used terms? What is the pattern of these translations?
+            </p>
+          </section>
+
+          <section class="report-section" id="method">
+            <p class="report-number">05</p>
+            <h2>5. Method</h2>
+            <p>
+              I asked AI to draft a codebook, clean the datasets to find related
+              items, and build the website. To ensure relevant data, AI
+              identified any terms in the datasets that are connected to the
+              military. Direct operational concepts like war wound, blast
+              injury, and trench fever are included. Terms related to frontline
+              and force health care, like fracture, infection, and malaria, are
+              also included. 39,707 English candidates were rejected from the
+              corpus. Some datasets provided Chinese translations used in
+              different regions. Therefore, I asked AI to add a tab if a term
+              has regional differences in translation, so viewers can tap to see
+              the difference easily. If some terms came with multiple
+              translations, another tab was also added.
+            </p>
+            <p>
+              I reviewed the product drafted by AI and made changes. The AI draft
+              had unclear definitions of a domain, which looked fine initially
+              during the testing phase of the entries, but then, as more entries
+              were added, some entries were showing up in the wrong domain. To
+              resolve this, I rewrote the definitions and examples in a Word
+              document, then gave it to AI to refine the codebook. Some
+              categories were also renamed to best describe the domain.
+            </p>
+            <p>
+              Entries that include the same word would be grouped together in the
+              term family in the Network graph, so that viewers interested in a
+              particular term family can filter and focus on that term family.
+            </p>
+
+            <figure class="report-inline-figure">
+              <img src="assets/report/image1.png" alt="Learning report figure 1" />
+            </figure>
+
+            <p>
+              Moreover, some translations have a pattern. For example, “性” is
+              often used as a modifier to mark the property of an illness/injury.
+              I asked AI to find out all the entries that have a similar pattern
+              in translation. A graph was made to filter and showcase the
+              frequency of the screened entries matching the pattern.
+            </p>
+
+            <figure class="report-inline-figure portrait-figure">
+              <img src="assets/report/image2.png" alt="Learning report figure 2" />
+            </figure>
+
+            <h3 class="report-subheading">Codebook Changes:</h3>
+            <div class="report-revisions">
+              <p><strong>v0.1</strong></p>
+              <p><strong>Tested on 24 entries</strong></p>
+              <p>Ensuring the domains work.</p>
+
+              <p><strong>v1.4</strong></p>
+              <p><strong>Separated treatments from conditions</strong></p>
+              <p>Explicit interventions were moved into the new Medical Treatment &amp; Prevention domain.</p>
+              <ul>
+                <li>After the data set expanded, I discovered that some terms belong to another category. Making a new category can categorize the terms better.</li>
+              </ul>
+
+              <p><strong>v1.6</strong></p>
+              <p><strong>Aligned domain names and treatment criteria</strong></p>
+              <p>Domain names were aligned with the Word Codebook. Assessment and monitoring concepts remain under Medical Treatment &amp; Prevention when the term is a clinical action.</p>
+              <ul>
+                <li>I altered the domain names, definitions, and decision rule so that the names are more accurate, and the definitions and decision rule are more elaborated.</li>
+              </ul>
+
+              <p><strong>v1.8</strong></p>
+              <p><strong>Aligned the codebook with the Word document</strong></p>
+              <p>All seven domain definitions, decision rules, boundary examples, and category sources were aligned with the current Word codebook.</p>
+              <ul>
+                <li>Some small corrections to make the codebook more precise, and more sources to back up the definitions.</li>
+              </ul>
+            </div>
+
+            <h3 class="report-subheading">Human-checked terms:</h3>
+
+            <h4>Casualty (10)</h4>
+            <ul class="report-term-list">
+              <li>abdominal injury → 腹部損傷</li>
+              <li>above knee amputation → 膝上截肢</li>
+              <li>closed fracture → 封閉性骨折</li>
+              <li>complicated dislocation → 併發脫位</li>
+              <li>crush syndrome → 擠壓症候群</li>
+              <li>diffuse axonal injury → 瀰漫性軸索損傷</li>
+              <li>Grazing sword-cut → 擦過切創</li>
+              <li>grenade-thrower's fracture → 擲彈兵骨折</li>
+              <li>Wind-contusion → 飛彈拂傷</li>
+              <li>wound edema → 傷口水腫</li>
+            </ul>
+
+            <h4>Infectious Disease (10)</h4>
+            <ul class="report-term-list">
+              <li>agonal infection → 瀕死期感染</li>
+              <li>autochthonous malaria → 本地瘧</li>
+              <li>benign tertian malaria → 良性間日瘧</li>
+              <li>colonization infection → 移生感染</li>
+              <li>concurrent infection → 並行感染</li>
+              <li>endothrix infections → 毛內癬菌感染</li>
+              <li>fusospirillary infection → 梭菌螺菌感染</li>
+              <li>herd infection → 群眾傳染</li>
+              <li>infectious agent → 感染媒介物</li>
+              <li>latent Mycobacterium tuberculosis infection → 潛伏性結核菌感染</li>
+            </ul>
+
+            <h4>Medical Treatment &amp; Prevention (10)</h4>
+            <ul class="report-term-list">
+              <li>alcohol-chloroform-ether mixture anesthesia → 醇醚氯仿混合液麻醉</li>
+              <li>Bard cardiopulmonary support pump → Bard心肺支持裝置</li>
+              <li>cardiopulmonary support pumps → 心臟支持幫浦</li>
+              <li>continuous positive airway pressure (CPAP) → 連續性呼吸道正壓通氣；連續性正壓呼吸器</li>
+              <li>fracture bed → 骨折床</li>
+              <li>live attenuated vaccine → 減毒活疫苗</li>
+              <li>occupational therapy → 職能治療</li>
+              <li>pulmonary artery wedge pressure monitoring following burns → 燒傷後肺動脈楔壓監測</li>
+              <li>subperiosteal anesthesia → 骨膜下麻醉</li>
+              <li>twilight anesthesia → 朦朧麻醉</li>
+            </ul>
+
+            <h4>Critical Illness (10)</h4>
+            <ul class="report-term-list">
+              <li>acute subdural hemorrhage → 急性硬腦膜下出血</li>
+              <li>bronchopulmonary septicemia → 支氣管肺性敗血病</li>
+              <li>cerebral shock → 腦休克</li>
+              <li>disseminated intravascular coagulopathy → 瀰漫性血管內凝血功能障礙</li>
+              <li>gastrointestinal bleeding → 胃腸出血</li>
+              <li>hematogenic shock → 血原性休克</li>
+              <li>intracranial hemorrhage → 顱內出血</li>
+              <li>occult hemorrhage → 隱藏性出血</li>
+              <li>toxic shock syndrome → 毒性休克症候群</li>
+              <li>vibrio septicemia → 弧菌性敗血症</li>
+            </ul>
+
+            <h4>Psychological health (10)</h4>
+            <ul class="report-term-list">
+              <li>anaclitic depression → 依賴性抑鬱</li>
+              <li>arteriosclerotic psychosis → 動脈硬化性精神病</li>
+              <li>delirium depressivum → 抑鬱性譫妄</li>
+              <li>dysglandular psychosis → 內分泌障礙性精神病</li>
+              <li>febrile psychosis → 熱病性精神病</li>
+              <li>paranoiac psychosis → 妄想性精神病</li>
+              <li>postdormital depression → 醒後抑鬱</li>
+              <li>schizoaffective psychosis → 感情分裂性精神病</li>
+              <li>situational psychosis → 境遇性精神病</li>
+              <li>traumatic hysteria → 外傷性癔病</li>
+            </ul>
+
+            <h4>Environmental &amp; field injury (10)</h4>
+            <ul class="report-term-list">
+              <li>altitude sickness → 高空病；高山病</li>
+              <li>Auricular frostbite → 耳郭凍瘡</li>
+              <li>cold injury → 寒害；冷傷</li>
+              <li>electric shock → 電擊</li>
+              <li>heat exhaustion → 熱衰竭</li>
+              <li>hypothermia → 體溫過低</li>
+              <li>noise-induced hearing loss → 噪音性耳聾</li>
+              <li>scorpion sting → 蠍螫傷</li>
+              <li>Ulcerated frostbite → 潰瘍性凍瘃</li>
+              <li>venomous snake bite → 毒蛇咬傷</li>
+            </ul>
+
+            <h4>CBRN Exposure (10)</h4>
+            <ul class="report-term-list">
+              <li>acute radiation syndrome → 急性放射性症候群</li>
+              <li>Diphosgene poisoning → 雙光氣中毒</li>
+              <li>Mustard-gas poisoning → 芥子氣中毒</li>
+              <li>Phosgene poisoning → 光氣中毒</li>
+              <li>Poisoning by vesicant gases → 糜爛性毒氣中毒</li>
+              <li>radioactive contamination → 放射性汙染；放射污染；放射性沾汙；放射線物質汙染；游離輻射污染</li>
+              <li>Radium poisoning → 鐳中毒</li>
+              <li>Suffocating gas poisoning → 窒息毒氣中毒</li>
+              <li>vesicant → 發泡劑</li>
+              <li>X-ray burns → X光灼傷</li>
+            </ul>
+
+            <p>
+              70 entries are manually checked, and all of them are correct after I
+              asked AI to strictly follow the datasets I provided.
+            </p>
+          </section>
+
+          <section class="report-section" id="analysis">
+            <p class="report-number">06</p>
+            <h2>6. Analysis</h2>
+            <p>
+              The Network Graph shows which Chinese term families connect the
+              seven care domains.
+            </p>
+            <p>
+              The domains are listed from the one with the most entries to the
+              one with the fewest, giving a clear view of the most relevant
+              sector in military medicine generally. The data shows that the most
+              relevant domain in military medicine is casualty, with 302 entries,
+              which makes sense because soldiers are likely to face physical
+              injuries during combat. Within the domain, the biggest term family
+              is “fracture”, with 163 entries, accounting for over half of the
+              “casualty” entries. This is because musculoskeletal injuries, which
+              include bone fractures<sup><a href="#report-footnote-1">1</a></sup>,
+              are the primary impediment to a medically ready and effective
+              military force<sup><a href="#report-footnote-2">2</a></sup>. Also,
+              Most of the terms regarding fractures are the names of different
+              types of fractures, while some of them mentioned the bone that was
+              fractured.
+            </p>
+
+            <figure class="report-inline-figure">
+              <img src="assets/report/image3.png" alt="Learning report figure 3" />
+            </figure>
+
+            <p>
+              The Morpheme lens Graph shows which Chinese word-formation patterns
+              recur in the filtered corpus, and how frequently do they occur.
+            </p>
+
+            <p>
+              It is shown that “性” as a modifier in translation is frequently
+              used. It marks a property describing an illness/injury. Furthermore,
+              some illnesses have fixed translations. For example, “malaria” is
+              translated as “瘧” as opposed to “瘧疾” when these is a modifier
+              before it. When a term includes a name, it will not be
+              transliterated. Instead, the English name will be retained in the
+              Chinese translation most of the time. If it only mentions one
+              person, “氏” would be added after the English name, but if it
+              mentions two people, “二氏” would be added. These findings show
+              that, as translators, we can use employ these approaches when we
+              encounter professional medical translation tasks.
+            </p>
+
+            <div class="report-figure-pair">
+              <figure class="report-inline-figure">
+                <img src="assets/report/image4.png" alt="Learning report figure 4" />
+              </figure>
+              <figure class="report-inline-figure">
+                <img src="assets/report/image5.png" alt="Learning report figure 5" />
+              </figure>
+            </div>
+
+            <p>
+              The Hierarchy graph shows how is each military-medicine domain
+              distributed across Chinese term forms.
+            </p>
+
+            <p>
+              Most of the terms have single equivalent, at least 60% of terms in
+              each domain has single Chinese equivalent. This might be the result
+              of the datasets not containing a lot of multiple translations.
+            </p>
+
+            <figure class="report-inline-figure">
+              <img src="assets/report/image6.png?v=analysis2" alt="Learning report figure 6" />
+            </figure>
+
+            <ol class="report-footnotes">
+              <li id="report-footnote-1">
+                World Health Organization. 2022. “Musculoskeletal Health.” World
+                Health Organization. 2022.
+                <a href="https://www.who.int/news-room/fact-sheets/detail/musculoskeletal-conditions" target="_blank" rel="noreferrer">https://www.who.int/news-room/fact-sheets/detail/musculoskeletal-conditions</a>.
+              </li>
+              <li id="report-footnote-2">
+                Rhon, M A J Daniel I, C O L Paul F Pasquina, and B G Deydre S
+                Teyhen. 2025. “Improving the Quality of Musculoskeletal Injury
+                Research in Military Settings: Introducing the Reporting of
+                Musculoskeletal Injuries in the MILitary (ROMMIL) Common Data
+                Element Checklist.” Military Medicine 191 (7–8): 127–29.
+                <a href="https://doi.org/10.1093/milmed/usaf363" target="_blank" rel="noreferrer">https://doi.org/10.1093/milmed/usaf363</a>.
+              </li>
+            </ol>
+          </section>
+
+          <section class="report-section" id="conclusion">
+            <p class="report-number">07</p>
+            <h2>7. Conclusion</h2>
+            <p>
+              This website presents the frequently used terms in military
+              medicine and their Chinese translation. Viewers can see the type of
+              illness that is most relevant in this field, learn the typical
+              translation of it, and find the pattern of translation. It also
+              does not limit a term to only one translation. Multiple translations
+              and regional translations, if available, can be filtered and found
+              separately. This website is useful for both translating and
+              studying medical terms.
+            </p>
+          </section>
+
+          <section class="report-section" id="reflection">
+            <p class="report-number">08</p>
+            <h2>8. Reflection</h2>
+            <p>
+              Through this project, I learned how to command AI more effectively.
+              Although AI can get many things done, it still have short-comings.
+              The most difficult part was asking AI to group the terms. For
+              example, it categorized a lot of terms wrongly, and I needed to give
+              AI an example and tell it to redo it. Human intervention is
+              necessary in order to produce a decent outcome. AI can produce a
+              better result with comprehensive prompts and examples. Explicitly
+              telling AI what to do and what not to do can prevent it from
+              hallucinating to a large extent. Also, AI cannot collect data
+              effectively. When I provided datasets to AI and did not tell it not
+              to seek data from other sites, it gave me results that were not
+              reliable. Having humans identify reliable data and provide it to AI
+              is necessary. Humans also need to check the results given by AI
+              carefully.
+            </p>
+
+            <figure class="report-inline-figure">
+              <img src="assets/report/image7.png?v=analysis2" alt="Learning report figure 7" />
+            </figure>
+            <figure class="report-inline-figure">
+              <img src="assets/report/image8.png?v=analysis2" alt="Learning report figure 8" />
+            </figure>
+            <figure class="report-inline-figure">
+              <img src="assets/report/image9.png?v=analysis2" alt="Learning report figure 9" />
+            </figure>
+          </section>
+        </article>
+      </div>
+
+      <nav class="page-next" aria-label="Back to explorer">
+        <span class="lang-en">Explore</span><span class="lang-zh">探索</span>
+        <a href="index.html#explorer">
+          <span class="lang-en">Return to the corpus explorer</span>
+          <span class="lang-zh">返回語料探索</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <span class="brand-mark small" aria-hidden="true">MF</span>
+        <p><span class="lang-en">A Translation Technology corpus project.</span><span class="lang-zh">翻譯科技課程語料專題。</span></p>
+      </div>
+      <p>
+        © 2026 ·
+        <a href="sources.html">
+          <span class="lang-en">Sources &amp; attribution</span>
+          <span class="lang-zh">資料來源與署名</span>
+        </a>
+      </p>
+    </footer>
+    <script src="assets/common.js?v=corpus42"></script>
+  </body>
+</html>
