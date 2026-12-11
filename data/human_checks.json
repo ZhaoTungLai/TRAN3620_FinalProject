@@ -1,0 +1,429 @@
+{
+  "meta": {
+    "imported": "2026-12-10",
+    "source_file": "medterm-frontline-filtered-2.csv",
+    "count": 70
+  },
+  "checked_entries": [
+    {
+      "id": "MM-053",
+      "source_text": "acute radiation syndrome",
+      "target_text": "急性放射性症候群",
+      "category": "cbrn_exposure"
+    },
+    {
+      "id": "MM-931",
+      "source_text": "Diphosgene poisoning",
+      "target_text": "雙光氣中毒",
+      "category": "cbrn_exposure"
+    },
+    {
+      "id": "MM-932",
+      "source_text": "Mustard-gas poisoning",
+      "target_text": "芥子氣中毒",
+      "category": "cbrn_exposure"
+    },
+    {
+      "id": "MM-930",
+      "source_text": "Phosgene poisoning",
+      "target_text": "光氣中毒",
+      "category": "cbrn_exposure"
+    },
+    {
+      "id": "MM-929",
+      "source_text": "Poisoning by vesicant gases",
+      "target_text": "糜爛性毒氣中毒",
+      "category": "cbrn_exposure"
+    },
+    {
+      "id": "MM-927",
+      "source_text": "radioactive contamination",
+      "target_text": "放射性汙染；放射污染；放射性沾汙；放射線物質汙染；游離輻射污染",
+      "category": "cbrn_exposure"
+    },
+    {
+      "id": "MM-928",
+      "source_text": "Radium poisoning",
+      "target_text": "鐳中毒",
+      "category": "cbrn_exposure"
+    },
+    {
+      "id": "MM-945",
+      "source_text": "Suffocating gas poisoning",
+      "target_text": "窒息毒氣中毒",
+      "category": "cbrn_exposure"
+    },
+    {
+      "id": "MM-906",
+      "source_text": "vesicant",
+      "target_text": "發泡劑",
+      "category": "cbrn_exposure"
+    },
+    {
+      "id": "MM-952",
+      "source_text": "X-ray burns",
+      "target_text": "X光灼傷",
+      "category": "cbrn_exposure"
+    },
+    {
+      "id": "MM-039",
+      "source_text": "abdominal injury",
+      "target_text": "腹部損傷",
+      "category": "combat_casualty"
+    },
+    {
+      "id": "MM-040",
+      "source_text": "above knee amputation",
+      "target_text": "膝上截肢",
+      "category": "combat_casualty"
+    },
+    {
+      "id": "MM-179",
+      "source_text": "closed fracture",
+      "target_text": "封閉性骨折",
+      "category": "combat_casualty"
+    },
+    {
+      "id": "MM-193",
+      "source_text": "complicated dislocation",
+      "target_text": "併發脫位",
+      "category": "combat_casualty"
+    },
+    {
+      "id": "MM-220",
+      "source_text": "crush syndrome",
+      "target_text": "擠壓症候群",
+      "category": "combat_casualty"
+    },
+    {
+      "id": "ES-0026",
+      "source_text": "diffuse axonal injury",
+      "target_text": "瀰漫性軸索損傷",
+      "category": "combat_casualty"
+    },
+    {
+      "id": "MM-936",
+      "source_text": "Grazing sword-cut",
+      "target_text": "擦過切創",
+      "category": "combat_casualty"
+    },
+    {
+      "id": "MM-378",
+      "source_text": "grenade-thrower's fracture",
+      "target_text": "擲彈兵骨折",
+      "category": "combat_casualty"
+    },
+    {
+      "id": "MM-951",
+      "source_text": "Wind-contusion",
+      "target_text": "飛彈拂傷",
+      "category": "combat_casualty"
+    },
+    {
+      "id": "MM-918",
+      "source_text": "wound edema",
+      "target_text": "傷口水腫",
+      "category": "combat_casualty"
+    },
+    {
+      "id": "ES-0044",
+      "source_text": "acute subdural hemorrhage",
+      "target_text": "急性硬腦膜下出血",
+      "category": "critical_care"
+    },
+    {
+      "id": "MM-139",
+      "source_text": "bronchopulmonary septicemia",
+      "target_text": "支氣管肺性敗血病",
+      "category": "critical_care"
+    },
+    {
+      "id": "MM-161",
+      "source_text": "cerebral shock",
+      "target_text": "腦休克",
+      "category": "critical_care"
+    },
+    {
+      "id": "MM-016",
+      "source_text": "disseminated intravascular coagulopathy",
+      "target_text": "瀰漫性血管內凝血功能障礙",
+      "category": "critical_care"
+    },
+    {
+      "id": "MM-020",
+      "source_text": "gastrointestinal bleeding",
+      "target_text": "胃腸出血",
+      "category": "critical_care"
+    },
+    {
+      "id": "MM-391",
+      "source_text": "hematogenic shock",
+      "target_text": "血原性休克",
+      "category": "critical_care"
+    },
+    {
+      "id": "MM-464",
+      "source_text": "intracranial hemorrhage",
+      "target_text": "顱內出血",
+      "category": "critical_care"
+    },
+    {
+      "id": "MM-571",
+      "source_text": "occult hemorrhage",
+      "target_text": "隱藏性出血",
+      "category": "critical_care"
+    },
+    {
+      "id": "ES-0019",
+      "source_text": "toxic shock syndrome",
+      "target_text": "毒性休克症候群",
+      "category": "critical_care"
+    },
+    {
+      "id": "MM-907",
+      "source_text": "vibrio septicemia",
+      "target_text": "弧菌性敗血症",
+      "category": "critical_care"
+    },
+    {
+      "id": "MM-066",
+      "source_text": "altitude sickness",
+      "target_text": "高空病；高山病",
+      "category": "environmental_injury"
+    },
+    {
+      "id": "MM-943",
+      "source_text": "Auricular frostbite",
+      "target_text": "耳郭凍瘡",
+      "category": "environmental_injury"
+    },
+    {
+      "id": "MM-923",
+      "source_text": "cold injury",
+      "target_text": "寒害；冷傷",
+      "category": "environmental_injury"
+    },
+    {
+      "id": "MM-282",
+      "source_text": "electric shock",
+      "target_text": "電擊",
+      "category": "environmental_injury"
+    },
+    {
+      "id": "ES-0016",
+      "source_text": "heat exhaustion",
+      "target_text": "熱衰竭",
+      "category": "environmental_injury"
+    },
+    {
+      "id": "ES-0004",
+      "source_text": "hypothermia",
+      "target_text": "體溫過低",
+      "category": "environmental_injury"
+    },
+    {
+      "id": "ES-0003",
+      "source_text": "noise-induced hearing loss",
+      "target_text": "噪音性耳聾",
+      "category": "environmental_injury"
+    },
+    {
+      "id": "MM-707",
+      "source_text": "scorpion sting",
+      "target_text": "蠍螫傷",
+      "category": "environmental_injury"
+    },
+    {
+      "id": "MM-947",
+      "source_text": "Ulcerated frostbite",
+      "target_text": "潰瘍性凍瘃",
+      "category": "environmental_injury"
+    },
+    {
+      "id": "MM-897",
+      "source_text": "venomous snake bite",
+      "target_text": "毒蛇咬傷",
+      "category": "environmental_injury"
+    },
+    {
+      "id": "MM-058",
+      "source_text": "agonal infection",
+      "target_text": "瀕死期感染",
+      "category": "infectious_disease"
+    },
+    {
+      "id": "MM-106",
+      "source_text": "autochthonous malaria",
+      "target_text": "本地瘧",
+      "category": "infectious_disease"
+    },
+    {
+      "id": "MM-126",
+      "source_text": "benign tertian malaria",
+      "target_text": "良性間日瘧",
+      "category": "infectious_disease"
+    },
+    {
+      "id": "MM-187",
+      "source_text": "colonization infection",
+      "target_text": "移生感染",
+      "category": "infectious_disease"
+    },
+    {
+      "id": "MM-200",
+      "source_text": "concurrent infection",
+      "target_text": "並行感染",
+      "category": "infectious_disease"
+    },
+    {
+      "id": "MM-290",
+      "source_text": "endothrix infections",
+      "target_text": "毛內癬菌感染",
+      "category": "infectious_disease"
+    },
+    {
+      "id": "MM-363",
+      "source_text": "fusospirillary infection",
+      "target_text": "梭菌螺菌感染",
+      "category": "infectious_disease"
+    },
+    {
+      "id": "MM-402",
+      "source_text": "herd infection",
+      "target_text": "群眾傳染",
+      "category": "infectious_disease"
+    },
+    {
+      "id": "MM-027",
+      "source_text": "infectious agent",
+      "target_text": "感染媒介物",
+      "category": "infectious_disease"
+    },
+    {
+      "id": "MM-030",
+      "source_text": "latent Mycobacterium tuberculosis infection",
+      "target_text": "潛伏性結核菌感染",
+      "category": "infectious_disease"
+    },
+    {
+      "id": "MM-060",
+      "source_text": "alcohol-chloroform-ether mixture anesthesia",
+      "target_text": "醇醚氯仿混合液麻醉",
+      "category": "medical_treatment"
+    },
+    {
+      "id": "MM-117",
+      "source_text": "Bard cardiopulmonary support pump",
+      "target_text": "Bard心肺支持裝置",
+      "category": "medical_treatment"
+    },
+    {
+      "id": "MM-153",
+      "source_text": "cardiopulmonary support pumps",
+      "target_text": "心臟支持幫浦",
+      "category": "medical_treatment"
+    },
+    {
+      "id": "MM-210",
+      "source_text": "continuous positive airway pressure (CPAP)",
+      "target_text": "連續性呼吸道正壓通氣；連續性正壓呼吸器",
+      "category": "medical_treatment"
+    },
+    {
+      "id": "MM-349",
+      "source_text": "fracture bed",
+      "target_text": "骨折床",
+      "category": "medical_treatment"
+    },
+    {
+      "id": "ES-0041",
+      "source_text": "live attenuated vaccine",
+      "target_text": "減毒活疫苗",
+      "category": "medical_treatment"
+    },
+    {
+      "id": "ES-0049",
+      "source_text": "occupational therapy",
+      "target_text": "職能治療",
+      "category": "medical_treatment"
+    },
+    {
+      "id": "MM-657",
+      "source_text": "pulmonary artery wedge pressure monitoring following burns",
+      "target_text": "燒傷後肺動脈楔壓監測",
+      "category": "medical_treatment"
+    },
+    {
+      "id": "MM-789",
+      "source_text": "subperiosteal anesthesia",
+      "target_text": "骨膜下麻醉",
+      "category": "medical_treatment"
+    },
+    {
+      "id": "MM-864",
+      "source_text": "twilight anesthesia",
+      "target_text": "朦朧麻醉",
+      "category": "medical_treatment"
+    },
+    {
+      "id": "MM-070",
+      "source_text": "anaclitic depression",
+      "target_text": "依賴性抑鬱",
+      "category": "psych_rehab"
+    },
+    {
+      "id": "MM-096",
+      "source_text": "arteriosclerotic psychosis",
+      "target_text": "動脈硬化性精神病",
+      "category": "psych_rehab"
+    },
+    {
+      "id": "MM-233",
+      "source_text": "delirium depressivum",
+      "target_text": "抑鬱性譫妄",
+      "category": "psych_rehab"
+    },
+    {
+      "id": "MM-279",
+      "source_text": "dysglandular psychosis",
+      "target_text": "內分泌障礙性精神病",
+      "category": "psych_rehab"
+    },
+    {
+      "id": "MM-334",
+      "source_text": "febrile psychosis",
+      "target_text": "熱病性精神病",
+      "category": "psych_rehab"
+    },
+    {
+      "id": "MM-590",
+      "source_text": "paranoiac psychosis",
+      "target_text": "妄想性精神病",
+      "category": "psych_rehab"
+    },
+    {
+      "id": "MM-633",
+      "source_text": "postdormital depression",
+      "target_text": "醒後抑鬱",
+      "category": "psych_rehab"
+    },
+    {
+      "id": "MM-705",
+      "source_text": "schizoaffective psychosis",
+      "target_text": "感情分裂性精神病",
+      "category": "psych_rehab"
+    },
+    {
+      "id": "MM-740",
+      "source_text": "situational psychosis",
+      "target_text": "境遇性精神病",
+      "category": "psych_rehab"
+    },
+    {
+      "id": "MM-847",
+      "source_text": "traumatic hysteria",
+      "target_text": "外傷性癔病",
+      "category": "psych_rehab"
+    }
+  ]
+}

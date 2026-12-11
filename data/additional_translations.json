@@ -1,0 +1,574 @@
+{
+  "meta": {
+    "generated": "2026-12-10",
+    "scope": "Translation variants matched to existing corpus entries only",
+    "matching": "Exact normalized English source term",
+    "source_rows": 15976,
+    "psychology_source_rows": 11085,
+    "cross_strait_source_rows": 4891,
+    "matched_entries": 25,
+    "source_files": [
+      "心理學名詞壓縮檔_0.ods",
+      "心理學名詞壓縮檔_1.ods",
+      "心理學名詞-兩岸心理學名詞壓縮檔_0.ods"
+    ]
+  },
+  "entries": [
+    {
+      "source_text": "affective psychosis",
+      "source_records": [
+        {
+          "source_id": "3270683",
+          "source_text": "affective psychosis",
+          "target_text": "情感性精神病",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "280",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3281670",
+          "source_text": "affective psychosis",
+          "target_text": "情感性精神病",
+          "mainland_text": "情感性精神病",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "183",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=affective+psychosis&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "agitated depression",
+      "source_records": [
+        {
+          "source_id": "3270724",
+          "source_text": "agitated depression",
+          "target_text": "激動性憂鬱症",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "321",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": []
+    },
+    {
+      "source_text": "analgesia",
+      "source_records": [
+        {
+          "source_id": "3270874",
+          "source_text": "analgesia",
+          "target_text": "止痛作用",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "471",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3281757",
+          "source_text": "analgesia",
+          "target_text": "止痛作用",
+          "mainland_text": "痛觉缺失",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "270",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=analgesia&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "anesthesia",
+      "source_records": [
+        {
+          "source_id": "3270904",
+          "source_text": "anesthesia",
+          "target_text": "麻醉",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "501",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3281780",
+          "source_text": "anesthesia",
+          "target_text": "麻醉",
+          "mainland_text": "感觉缺失",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "293",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=anesthesia&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "anxiety",
+      "source_records": [
+        {
+          "source_id": "3270980",
+          "source_text": "anxiety",
+          "target_text": "焦慮",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "577",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3281824",
+          "source_text": "anxiety",
+          "target_text": "焦慮",
+          "mainland_text": "焦虑",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "337",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=anxiety&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "anxiety disorder",
+      "source_records": [],
+      "cross_strait_records": [
+        {
+          "source_id": "3281827",
+          "source_text": "anxiety disorder",
+          "target_text": "焦慮症；焦慮疾患",
+          "mainland_text": "焦虑性障碍",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "340",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=anxiety+disorder&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "cell-mediated immunity",
+      "source_records": [
+        {
+          "source_id": "3271952",
+          "source_text": "cell-mediated immunity",
+          "target_text": "細胞免疫反應系統",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "1549",
+          "source_updated": "2023-01-17"
+        },
+        {
+          "source_id": "3271952",
+          "source_text": "cell-mediated immunity",
+          "target_text": "細胞促成性免疫",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "1549",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3282319",
+          "source_text": "cell-mediated immunity",
+          "target_text": "細胞免疫反應系統；細胞促成性免疫",
+          "mainland_text": "细胞介导免疫",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "832",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=cell-mediated+immunity&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "endogenous depression",
+      "source_records": [
+        {
+          "source_id": "3273994",
+          "source_text": "endogenous depression",
+          "target_text": "內因型憂鬱症",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "3591",
+          "source_updated": "2023-01-17"
+        },
+        {
+          "source_id": "3273994",
+          "source_text": "endogenous depression",
+          "target_text": "內衍型憂鬱症",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "3591",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3283225",
+          "source_text": "endogenous depression",
+          "target_text": "內因型憂鬱症；內衍型憂鬱症",
+          "mainland_text": "内源性抑郁",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "1738",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=endogenous+depression&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "generalized anxiety disorder",
+      "source_records": [
+        {
+          "source_id": "3274854",
+          "source_text": "generalized anxiety disorder(GAD)",
+          "target_text": "廣泛性焦慮疾患",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "4451",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3283517",
+          "source_text": "generalized anxiety disorder",
+          "target_text": "廣泛性焦慮疾患",
+          "mainland_text": "广泛性焦虑症",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "2030",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=generalized+anxiety+disorder&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "humoral immunity",
+      "source_records": [
+        {
+          "source_id": "3275378",
+          "source_text": "humoral immunity",
+          "target_text": "體液免疫",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "4975",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": []
+    },
+    {
+      "source_text": "hypothermia",
+      "source_records": [
+        {
+          "source_id": "3275435",
+          "source_text": "hypothermia",
+          "target_text": "體溫過低",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "5032",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": []
+    },
+    {
+      "source_text": "hypovolemia",
+      "source_records": [
+        {
+          "source_id": "3275444",
+          "source_text": "hypovolemia",
+          "target_text": "血容積過低",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "5041",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": []
+    },
+    {
+      "source_text": "major depressive disorder",
+      "source_records": [
+        {
+          "source_id": "3276522",
+          "source_text": "major depressive disorder(MDD)",
+          "target_text": "重鬱症",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "6118",
+          "source_updated": "2023-01-17"
+        },
+        {
+          "source_id": "3276522",
+          "source_text": "major depressive disorder(MDD)",
+          "target_text": "嚴重憂鬱疾患",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "6118",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": []
+    },
+    {
+      "source_text": "manic-depressive psychosis",
+      "source_records": [
+        {
+          "source_id": "3276557",
+          "source_text": "manic-depressive psychosis",
+          "target_text": "躁鬱症",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "6153",
+          "source_updated": "2023-01-17"
+        },
+        {
+          "source_id": "3276557",
+          "source_text": "manic-depressive psychosis",
+          "target_text": "躁鬱精神病",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "6153",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3284201",
+          "source_text": "manic-depressive psychosis",
+          "target_text": "躁鬱症；躁鬱精神病",
+          "mainland_text": "躁狂抑郁性精神病",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "2714",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=manic-depressive+psychosis&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "natural immunity",
+      "source_records": [
+        {
+          "source_id": "3277196",
+          "source_text": "natural immunity",
+          "target_text": "天然免疫",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "6792",
+          "source_updated": "2023-01-17"
+        },
+        {
+          "source_id": "3277196",
+          "source_text": "natural immunity",
+          "target_text": "先天免疫",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "6792",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3284447",
+          "source_text": "natural immunity",
+          "target_text": "天然免疫；先天免疫",
+          "mainland_text": "天然免疫",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "2960",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=natural+immunity&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "occupational therapy",
+      "source_records": [
+        {
+          "source_id": "3277556",
+          "source_text": "occupational therapy",
+          "target_text": "職能治療（法）",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "7152",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": []
+    },
+    {
+      "source_text": "organic psychosis",
+      "source_records": [
+        {
+          "source_id": "3277669",
+          "source_text": "organic psychosis",
+          "target_text": "器質性精神病",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "7264",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": []
+    },
+    {
+      "source_text": "post-traumatic stress disorder",
+      "source_records": [],
+      "cross_strait_records": [
+        {
+          "source_id": "3284910",
+          "source_text": "post-traumatic stress disorder",
+          "target_text": "創傷後壓力疾患",
+          "mainland_text": "创伤后应激障碍",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "3423",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=post-traumatic+stress+disorder&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "psychic trauma",
+      "source_records": [
+        {
+          "source_id": "3278650",
+          "source_text": "psychic trauma",
+          "target_text": "心理創傷",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "8245",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3285004",
+          "source_text": "psychic trauma",
+          "target_text": "心理創傷",
+          "mainland_text": "心理创伤；精神创伤",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "3517",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=psychic+trauma&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "psychosis",
+      "source_records": [
+        {
+          "source_id": "3278746",
+          "source_text": "psychosis",
+          "target_text": "精神病",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "8341",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3285072",
+          "source_text": "psychosis",
+          "target_text": "精神病",
+          "mainland_text": "精神病",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "3585",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=psychosis&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "reactive depression",
+      "source_records": [
+        {
+          "source_id": "3278916",
+          "source_text": "reactive depression",
+          "target_text": "反應性憂鬱",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "8511",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": []
+    },
+    {
+      "source_text": "rehabilitation",
+      "source_records": [
+        {
+          "source_id": "3279038",
+          "source_text": "rehabilitation",
+          "target_text": "復健",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "8633",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3285209",
+          "source_text": "rehabilitation",
+          "target_text": "復健",
+          "mainland_text": "康复",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "3722",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=rehabilitation&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "sleep disorder",
+      "source_records": [
+        {
+          "source_id": "3279871",
+          "source_text": "sleep disorder",
+          "target_text": "睡眠疾患",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "9466",
+          "source_updated": "2023-01-17"
+        },
+        {
+          "source_id": "3279871",
+          "source_text": "sleep disorder",
+          "target_text": "睡眠障礙",
+          "source_file": "心理學名詞壓縮檔_0.ods",
+          "source_row": "9466",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": []
+    },
+    {
+      "source_text": "toxic psychosis",
+      "source_records": [
+        {
+          "source_id": "3280841",
+          "source_text": "toxic psychosis",
+          "target_text": "中毒性精神病",
+          "source_file": "心理學名詞壓縮檔_1.ods",
+          "source_row": "436",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3286095",
+          "source_text": "toxic psychosis",
+          "target_text": "中毒性精神病",
+          "mainland_text": "中毒性精神病",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "4608",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=toxic+psychosis&query_field=title&query_op=and"
+        }
+      ]
+    },
+    {
+      "source_text": "trauma",
+      "source_records": [
+        {
+          "source_id": "3280914",
+          "source_text": "trauma",
+          "target_text": "創傷",
+          "source_file": "心理學名詞壓縮檔_1.ods",
+          "source_row": "509",
+          "source_updated": "2023-01-17"
+        }
+      ],
+      "cross_strait_records": [
+        {
+          "source_id": "3286124",
+          "source_text": "trauma",
+          "target_text": "創傷",
+          "mainland_text": "创伤",
+          "source_file": "心理學名詞-兩岸心理學名詞壓縮檔_0.ods",
+          "source_row": "4637",
+          "source_updated": "2017-08-18",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=trauma&query_field=title&query_op=and"
+        }
+      ]
+    }
+  ]
+}

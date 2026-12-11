@@ -1,0 +1,2287 @@
+{
+  "meta": {
+    "title": "Regional terminology glossary",
+    "source": {
+      "source": "eSaurus English-Chinese Medical Dictionary",
+      "source_url": "https://esaurus.org",
+      "retrieved": "2026-11-26",
+      "api_entries": 2253,
+      "entries_with_variation": 1067
+    },
+    "cross_strait": {
+      "source": "兩岸對照名詞-醫學壓縮檔_0.ods",
+      "url": "https://terms.naer.edu.tw/",
+      "rows": 885,
+      "selected_entries": 10
+    },
+    "entries": 41,
+    "note": "Rows are restricted to English terms that match the project's military-medicine concept filters and for which eSaurus or the supplied cross-strait comparison records region-specific forms."
+  },
+  "entries": [
+    {
+      "id": "RG-001",
+      "source_text": "rotator cuff injury",
+      "category": "combat_casualty",
+      "url": "https://esaurus.org/rotator-cuff-injury/",
+      "source_updated": "2021-08-16T01:22:55",
+      "variants": [
+        {
+          "zh_hant": "肩袖損傷",
+          "zh_hans": "肩袖损伤",
+          "regions": {
+            "mainland": "standardized",
+            "taiwan": "widespread",
+            "hong_kong": "widespread"
+          }
+        },
+        {
+          "zh_hant": "肩旋轉袖損傷",
+          "zh_hans": "肩旋转袖损伤",
+          "regions": {
+            "mainland": "widespread",
+            "taiwan": "widespread",
+            "hong_kong": "widespread"
+          }
+        },
+        {
+          "zh_hant": "旋轉肌袖損傷",
+          "zh_hans": "旋转肌袖损伤",
+          "regions": {
+            "taiwan": "widespread",
+            "hong_kong": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "肩袖損傷",
+            "zh_hans": "肩袖损伤",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [
+          {
+            "zh_hant": "肩袖損傷",
+            "zh_hans": "肩袖损伤",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "肩旋轉袖損傷",
+            "zh_hans": "肩旋转袖损伤",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "旋轉肌袖損傷",
+            "zh_hans": "旋转肌袖损伤",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ],
+        "taiwan": [
+          {
+            "zh_hant": "肩袖損傷",
+            "zh_hans": "肩袖损伤",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "肩旋轉袖損傷",
+            "zh_hans": "肩旋转袖损伤",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "旋轉肌袖損傷",
+            "zh_hans": "旋转肌袖损伤",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-002",
+      "source_text": "noise-induced hearing loss",
+      "category": "environmental_injury",
+      "url": "https://esaurus.org/noise-induced-hearing-loss-nihl/",
+      "source_updated": "2021-08-14T20:14:14",
+      "variants": [
+        {
+          "zh_hant": "噪聲性聾",
+          "zh_hans": "噪声性聋",
+          "regions": {
+            "mainland": "standardized",
+            "taiwan": "widespread",
+            "hong_kong": "widespread"
+          }
+        },
+        {
+          "zh_hant": "噪聲性聽力減退",
+          "zh_hans": "噪声性听力减退",
+          "regions": {
+            "mainland": "standardized",
+            "hong_kong": "widespread"
+          }
+        },
+        {
+          "zh_hant": "噪音性耳聾",
+          "zh_hans": "噪音性耳聋",
+          "regions": {
+            "taiwan": "standardized",
+            "hong_kong": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "噪聲性聾",
+            "zh_hans": "噪声性聋",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "噪聲性聽力減退",
+            "zh_hans": "噪声性听力减退",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [
+          {
+            "zh_hant": "噪聲性聾",
+            "zh_hans": "噪声性聋",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "噪聲性聽力減退",
+            "zh_hans": "噪声性听力减退",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "噪音性耳聾",
+            "zh_hans": "噪音性耳聋",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ],
+        "taiwan": [
+          {
+            "zh_hant": "噪音性耳聾",
+            "zh_hans": "噪音性耳聋",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-003",
+      "source_text": "hypothermia",
+      "category": "environmental_injury",
+      "url": "https://esaurus.org/hypothermia/",
+      "source_updated": "2017-03-02T13:56:53",
+      "variants": [
+        {
+          "zh_hant": "低溫",
+          "zh_hans": "低温",
+          "regions": {
+            "mainland": "standardized",
+            "hong_kong": "widespread"
+          }
+        },
+        {
+          "zh_hant": "低體溫",
+          "zh_hans": "低体温",
+          "regions": {
+            "mainland": "standardized",
+            "hong_kong": "widespread"
+          }
+        },
+        {
+          "zh_hant": "體溫過低",
+          "zh_hans": "体温过低",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "失溫症",
+          "zh_hans": "失温症",
+          "regions": {
+            "mainland": "widespread",
+            "taiwan": "widespread",
+            "hong_kong": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "低溫",
+            "zh_hans": "低温",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "低體溫",
+            "zh_hans": "低体温",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [
+          {
+            "zh_hant": "低溫",
+            "zh_hans": "低温",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "低體溫",
+            "zh_hans": "低体温",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "失溫症",
+            "zh_hans": "失温症",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ],
+        "taiwan": [
+          {
+            "zh_hant": "體溫過低",
+            "zh_hans": "体温过低",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-004",
+      "source_text": "hypovolemia",
+      "category": "critical_care",
+      "url": "https://esaurus.org/hypovolemia/",
+      "source_updated": "2017-02-17T11:07:02",
+      "variants": [
+        {
+          "zh_hant": "血溶量減少",
+          "zh_hans": "血容量减少",
+          "regions": {
+            "mainland": "standardized",
+            "taiwan": "standardized",
+            "hong_kong": "widespread"
+          }
+        },
+        {
+          "zh_hant": "低血容量",
+          "zh_hans": "低血容量",
+          "regions": {
+            "taiwan": "standardized",
+            "mainland": "widespread",
+            "hong_kong": "widespread"
+          }
+        },
+        {
+          "zh_hant": "血容量不足",
+          "zh_hans": "血容量不足",
+          "regions": {
+            "mainland": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "血溶量減少",
+            "zh_hans": "血容量减少",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "血容量不足",
+            "zh_hans": "血容量不足",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [
+          {
+            "zh_hant": "血溶量減少",
+            "zh_hans": "血容量减少",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "低血容量",
+            "zh_hans": "低血容量",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ],
+        "taiwan": [
+          {
+            "zh_hant": "血溶量減少",
+            "zh_hans": "血容量减少",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "低血容量",
+            "zh_hans": "低血容量",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-005",
+      "source_text": "scaphoid fracture",
+      "category": "combat_casualty",
+      "url": "https://esaurus.org/scaphoid-fracture/",
+      "source_updated": "2017-02-02T18:05:15",
+      "variants": [
+        {
+          "zh_hant": "舟骨骨折",
+          "zh_hans": "舟骨骨折",
+          "regions": {
+            "mainland": "widespread",
+            "taiwan": "standardized",
+            "hong_kong": "widespread"
+          }
+        },
+        {
+          "zh_hant": "舟狀骨骨折",
+          "zh_hans": "舟状骨骨折",
+          "regions": {
+            "taiwan": "standardized",
+            "hong_kong": "widespread"
+          }
+        },
+        {
+          "zh_hant": "手舟骨骨折",
+          "zh_hans": "手舟骨骨折",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "腕舟骨骨折",
+          "zh_hans": "腕舟骨骨折",
+          "regions": {
+            "mainland": "widespread",
+            "hong_kong": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "手舟骨骨折",
+            "zh_hans": "手舟骨骨折",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [
+          {
+            "zh_hant": "舟骨骨折",
+            "zh_hans": "舟骨骨折",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "舟狀骨骨折",
+            "zh_hans": "舟状骨骨折",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "腕舟骨骨折",
+            "zh_hans": "腕舟骨骨折",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ],
+        "taiwan": [
+          {
+            "zh_hant": "舟骨骨折",
+            "zh_hans": "舟骨骨折",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "舟狀骨骨折",
+            "zh_hans": "舟状骨骨折",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-006",
+      "source_text": "hypoxemia",
+      "category": "critical_care",
+      "url": "https://esaurus.org/hypoxemia-hypoxaemia/",
+      "source_updated": "2016-11-10T11:25:43",
+      "variants": [
+        {
+          "zh_hant": "低氧血",
+          "zh_hans": "低氧血[症]",
+          "regions": {
+            "mainland": "standardized",
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "低血氧",
+          "zh_hans": "低血氧[症]",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "低氧血",
+            "zh_hans": "低氧血[症]",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "低氧血",
+            "zh_hans": "低氧血[症]",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "低血氧",
+            "zh_hans": "低血氧[症]",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-007",
+      "source_text": "ventilation-perfusion ratio",
+      "category": "medical_treatment",
+      "url": "https://esaurus.org/ventilation-perfusion-ratio/",
+      "source_updated": "2016-09-29T10:35:56",
+      "variants": [
+        {
+          "zh_hant": "換氣灌注比率",
+          "zh_hans": "换气灌注比率",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "通氣灌註比率",
+          "zh_hans": "通气灌注比率",
+          "regions": {
+            "mainland": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "通氣灌註比率",
+            "zh_hans": "通气灌注比率",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "換氣灌注比率",
+            "zh_hans": "换气灌注比率",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-008",
+      "source_text": "dysentery",
+      "category": "infectious_disease",
+      "url": "https://esaurus.org/dysentery-%e7%97%a2%e7%96%be-%e8%b5%a4%e7%97%a2/",
+      "source_updated": "2017-07-24",
+      "variants": [
+        {
+          "zh_hant": "痢疾",
+          "zh_hans": "痢疾",
+          "regions": {
+            "mainland": "standardized",
+            "taiwan": "standardized",
+            "hong_kong": "widespread"
+          },
+          "source_label": "兩岸對照"
+        },
+        {
+          "zh_hant": "赤痢",
+          "zh_hans": "赤痢",
+          "regions": {
+            "taiwan": "standardized"
+          },
+          "source_label": "兩岸對照"
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "痢疾",
+            "zh_hans": "痢疾",
+            "role": "standardized",
+            "source_label": "兩岸對照"
+          }
+        ],
+        "hong_kong": [
+          {
+            "zh_hant": "痢疾",
+            "zh_hans": "痢疾",
+            "role": "widespread",
+            "source_label": "兩岸對照"
+          }
+        ],
+        "taiwan": [
+          {
+            "zh_hant": "痢疾",
+            "zh_hans": "痢疾",
+            "role": "standardized",
+            "source_label": "兩岸對照"
+          },
+          {
+            "zh_hant": "赤痢",
+            "zh_hans": "赤痢",
+            "role": "standardized",
+            "source_label": "兩岸對照"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-009",
+      "source_text": "fungal infection",
+      "category": "infectious_disease",
+      "url": "https://esaurus.org/fungal-infection/",
+      "source_updated": "2016-09-07T09:37:05",
+      "variants": [
+        {
+          "zh_hant": "真菌感染",
+          "zh_hans": "真菌感染",
+          "regions": {
+            "mainland": "standardized",
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "黴菌感染",
+          "zh_hans": "霉菌感染",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "真菌感染",
+            "zh_hans": "真菌感染",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "真菌感染",
+            "zh_hans": "真菌感染",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "黴菌感染",
+            "zh_hans": "霉菌感染",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-010",
+      "source_text": "whiplash injury",
+      "category": "combat_casualty",
+      "url": "https://esaurus.org/whiplash-injury/",
+      "source_updated": "2016-09-06T23:30:23",
+      "variants": [
+        {
+          "zh_hant": "揮鞭傷",
+          "zh_hans": "挥鞭伤",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "馬鞭式創傷",
+          "zh_hans": "马鞭式创伤",
+          "regions": {
+            "taiwan": "widespread",
+            "hong_kong": "widespread"
+          }
+        },
+        {
+          "zh_hant": "揮鞭式創傷",
+          "zh_hans": "挥鞭式创伤",
+          "regions": {
+            "taiwan": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "揮鞭傷",
+            "zh_hans": "挥鞭伤",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [
+          {
+            "zh_hant": "馬鞭式創傷",
+            "zh_hans": "马鞭式创伤",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ],
+        "taiwan": [
+          {
+            "zh_hant": "馬鞭式創傷",
+            "zh_hans": "马鞭式创伤",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "揮鞭式創傷",
+            "zh_hans": "挥鞭式创伤",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-011",
+      "source_text": "compression fracture",
+      "category": "combat_casualty",
+      "url": "https://esaurus.org/compression-fracture/",
+      "source_updated": "2016-09-05T22:10:15",
+      "variants": [
+        {
+          "zh_hant": "壓縮骨折",
+          "zh_hans": "压缩骨折",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "壓迫性骨折",
+          "zh_hans": "压迫性骨折",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "壓縮骨折",
+            "zh_hans": "压缩骨折",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "壓迫性骨折",
+            "zh_hans": "压迫性骨折",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-012",
+      "source_text": "patient-controlled analgesia",
+      "category": "medical_treatment",
+      "url": "https://esaurus.org/patient-controlled-analgesia-pca-%e7%97%85%e4%ba%ba%e8%87%aa%e6%8e%a7%e9%95%87%e7%97%9b-%e6%82%a3%e8%80%85%e8%87%aa%e6%8e%a7%e9%95%87%e7%97%9b%e6%9c%af-%e7%97%85%e4%ba%ba%e8%87%aa%e6%8e%a7/",
+      "source_updated": "2016-08-31T21:22:37",
+      "variants": [
+        {
+          "zh_hant": "患者自控鎮痛術",
+          "zh_hans": "患者自控镇痛术",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "病人自控鎮痛",
+          "zh_hans": "病人自控镇痛",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "病人自控式止痛術",
+          "zh_hans": "病人自控式止痛术",
+          "regions": {
+            "taiwan": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "患者自控鎮痛術",
+            "zh_hans": "患者自控镇痛术",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "病人自控鎮痛",
+            "zh_hans": "病人自控镇痛",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "病人自控式止痛術",
+            "zh_hans": "病人自控式止痛术",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-013",
+      "source_text": "septic arthritis",
+      "category": "infectious_disease",
+      "url": "https://esaurus.org/septic-arthritis/",
+      "source_updated": "2016-08-25T19:35:41",
+      "variants": [
+        {
+          "zh_hant": "膿毒性關節炎",
+          "zh_hans": "脓毒性关节炎",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "敗血性關節炎",
+          "zh_hans": "败血性关节炎",
+          "regions": {
+            "taiwan": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "膿毒性關節炎",
+            "zh_hans": "脓毒性关节炎",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "敗血性關節炎",
+            "zh_hans": "败血性关节炎",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-014",
+      "source_text": "infectious disease",
+      "category": "infectious_disease",
+      "url": "https://esaurus.org/infectious-disease-%e4%bc%a0%e6%9f%93%e6%80%a7%e7%96%be%e7%97%85-%e4%bc%a0%e6%9f%93%e7%97%85-%e6%84%9f%e6%9f%93%e6%80%a7%e7%96%be%e7%97%85/",
+      "source_updated": "2016-08-25T11:10:12",
+      "variants": [
+        {
+          "zh_hant": "傳染性疾病",
+          "zh_hans": "传染性疾病",
+          "regions": {
+            "mainland": "standardized",
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "傳染病",
+          "zh_hans": "传染病",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "感染性疾病",
+          "zh_hans": "感染性疾病",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "傳染性疾病",
+            "zh_hans": "传染性疾病",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "傳染病",
+            "zh_hans": "传染病",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "傳染性疾病",
+            "zh_hans": "传染性疾病",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "感染性疾病",
+            "zh_hans": "感染性疾病",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-015",
+      "source_text": "infectious mononucleosis",
+      "category": "infectious_disease",
+      "url": "https://esaurus.org/infectious-mononucleosis/",
+      "source_updated": "2016-08-25T11:02:02",
+      "variants": [
+        {
+          "zh_hant": "傳染性單核白血球增多症",
+          "zh_hans": "传染性单核白血球增多症",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "傳染性單核細胞增多症",
+          "zh_hans": "传染性单核细胞增多症",
+          "regions": {
+            "mainland": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "傳染性單核細胞增多症",
+            "zh_hans": "传染性单核细胞增多症",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "傳染性單核白血球增多症",
+            "zh_hans": "传染性单核白血球增多症",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-016",
+      "source_text": "heat stroke",
+      "category": "environmental_injury",
+      "url": "https://esaurus.org/heat-stroke/",
+      "source_updated": "2017-07-24",
+      "variants": [
+        {
+          "zh_hant": "中暑",
+          "zh_hans": "中暑",
+          "regions": {
+            "mainland": "standardized",
+            "taiwan": "standardized"
+          },
+          "source_label": "兩岸對照"
+        },
+        {
+          "zh_hant": "熱射病",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185181",
+          "source_row": "359",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=heat+stroke&query_field=title&query_op=and"
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "中暑",
+            "zh_hans": "中暑",
+            "role": "standardized",
+            "source_label": "兩岸對照"
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "中暑",
+            "zh_hans": "中暑",
+            "role": "standardized",
+            "source_label": "兩岸對照"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-017",
+      "source_text": "septic shock",
+      "category": "critical_care",
+      "url": "https://esaurus.org/septic-shock/",
+      "source_updated": "2016-08-24T10:20:14",
+      "variants": [
+        {
+          "zh_hant": "感染性休克",
+          "zh_hans": "感染性休克",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "敗血性休克",
+          "zh_hans": "败血性休克",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "感染性休克",
+            "zh_hans": "感染性休克",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "敗血性休克",
+            "zh_hans": "败血性休克",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-018",
+      "source_text": "toxic shock syndrome",
+      "category": "critical_care",
+      "url": "https://esaurus.org/toxic-shock-syndrome/",
+      "source_updated": "2016-08-18T10:07:24",
+      "variants": [
+        {
+          "zh_hant": "中毒性休剋綜合徵",
+          "zh_hans": "中毒性休克综合征",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "毒性休克症候群",
+          "zh_hans": "毒性休克症候群",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "中毒性休剋綜合徵",
+            "zh_hans": "中毒性休克综合征",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "毒性休克症候群",
+            "zh_hans": "毒性休克症候群",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-019",
+      "source_text": "generalized anxiety disorder",
+      "category": "psych_rehab",
+      "url": "https://esaurus.org/generalized-anxiety-disorder/",
+      "source_updated": "2016-08-17T19:47:41",
+      "variants": [
+        {
+          "zh_hant": "廣泛性焦慮疾患",
+          "zh_hans": "广泛性焦虑疾患",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "廣泛性焦慮症",
+          "zh_hans": "广泛性焦虑症",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "廣泛性焦慮障礙",
+          "zh_hans": "广泛性焦虑障碍",
+          "regions": {
+            "mainland": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "廣泛性焦慮症",
+            "zh_hans": "广泛性焦虑症",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "廣泛性焦慮障礙",
+            "zh_hans": "广泛性焦虑障碍",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "廣泛性焦慮疾患",
+            "zh_hans": "广泛性焦虑疾患",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-020",
+      "source_text": "anxiety disorder",
+      "category": "psych_rehab",
+      "url": "https://esaurus.org/anxiety-disorder-%e7%84%a6%e8%99%91%e6%80%a7%e9%9a%9c%e7%a2%8d-%e7%84%a6%e8%99%91%e7%97%87/",
+      "source_updated": "2016-08-17T19:41:28",
+      "variants": [
+        {
+          "zh_hant": "焦慮症",
+          "zh_hans": "焦虑症",
+          "regions": {
+            "mainland": "standardized",
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "焦慮性障礙",
+          "zh_hans": "焦虑性障碍",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "焦慮疾患",
+          "zh_hans": "焦虑疾患",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "焦慮症",
+            "zh_hans": "焦虑症",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "焦慮性障礙",
+            "zh_hans": "焦虑性障碍",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "焦慮症",
+            "zh_hans": "焦虑症",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "焦慮疾患",
+            "zh_hans": "焦虑疾患",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-021",
+      "source_text": "nasopharyngeal airway",
+      "category": "medical_treatment",
+      "url": "https://esaurus.org/nasopharyngeal-airway/",
+      "source_updated": "2016-08-16T00:38:51",
+      "variants": [
+        {
+          "zh_hant": "鼻咽通氣管",
+          "zh_hans": "鼻咽通气管",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "鼻咽氣道",
+          "zh_hans": "鼻咽气道",
+          "regions": {
+            "mainland": "widespread",
+            "taiwan": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "鼻咽通氣管",
+            "zh_hans": "鼻咽通气管",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "鼻咽氣道",
+            "zh_hans": "鼻咽气道",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-022",
+      "source_text": "mechanical ventilation",
+      "category": "medical_treatment",
+      "url": "https://esaurus.org/mechanical-ventilation/",
+      "source_updated": "2016-08-13T12:17:14",
+      "variants": [
+        {
+          "zh_hant": "機械換氣",
+          "zh_hans": "机械换气",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "機械通氣",
+          "zh_hans": "机械通气",
+          "regions": {
+            "mainland": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "機械通氣",
+            "zh_hans": "机械通气",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "機械換氣",
+            "zh_hans": "机械换气",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-023",
+      "source_text": "intermittent mandatory ventilation",
+      "category": "medical_treatment",
+      "url": "https://esaurus.org/intermittent-mandatory-ventilation-imv/",
+      "source_updated": "2016-08-13T12:07:24",
+      "variants": [
+        {
+          "zh_hant": "間歇強制通氣",
+          "zh_hans": "间歇强制通气",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "間歇強制換氣",
+          "zh_hans": "间歇强制换气",
+          "regions": {
+            "taiwan": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "間歇強制通氣",
+            "zh_hans": "间歇强制通气",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "間歇強制換氣",
+            "zh_hans": "间歇强制换气",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-024",
+      "source_text": "synchronized intermittent mandatory ventilation",
+      "category": "medical_treatment",
+      "url": "https://esaurus.org/synchronized-intermittent-mandatory-ventilation-simv/",
+      "source_updated": "2016-08-13T12:03:55",
+      "variants": [
+        {
+          "zh_hant": "同步間歇指令通氣",
+          "zh_hans": "同步间歇指令通气",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "同步間歇強制通氣",
+          "zh_hans": "同步间歇强制通气",
+          "regions": {
+            "mainland": "widespread",
+            "taiwan": "widespread"
+          }
+        },
+        {
+          "zh_hant": "同步間歇性強制換氣",
+          "zh_hans": "同步间歇性强制换气",
+          "regions": {
+            "taiwan": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "同步間歇指令通氣",
+            "zh_hans": "同步间歇指令通气",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "同步間歇強制通氣",
+            "zh_hans": "同步间歇强制通气",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "同步間歇性強制換氣",
+            "zh_hans": "同步间歇性强制换气",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-025",
+      "source_text": "intermittent positive pressure ventilation",
+      "category": "medical_treatment",
+      "url": "https://esaurus.org/intermittent-positive-pressure-ventilation-ippv/",
+      "source_updated": "2016-08-12T22:53:10",
+      "variants": [
+        {
+          "zh_hant": "間歇正壓通氣",
+          "zh_hans": "间歇正压通气",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "間歇正壓換氣",
+          "zh_hans": "间歇正压换气",
+          "regions": {
+            "taiwan": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "間歇正壓通氣",
+            "zh_hans": "间歇正压通气",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "間歇正壓換氣",
+            "zh_hans": "间歇正压换气",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-026",
+      "source_text": "continuous positive airway pressure",
+      "category": "medical_treatment",
+      "url": "https://esaurus.org/continuous-positive-airway-pressure-cpap/",
+      "source_updated": "2016-08-12T22:44:32",
+      "variants": [
+        {
+          "zh_hant": "連續性正呼吸道壓力",
+          "zh_hans": "连续性正呼吸道压力",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "連續氣道正壓通氣",
+          "zh_hans": "连续气道正压通气",
+          "regions": {
+            "mainland": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "連續氣道正壓通氣",
+            "zh_hans": "连续气道正压通气",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "連續性正呼吸道壓力",
+            "zh_hans": "连续性正呼吸道压力",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-027",
+      "source_text": "inactivated vaccine",
+      "category": "medical_treatment",
+      "url": "https://esaurus.org/inactivated-vaccine/",
+      "source_updated": "2016-08-10T22:31:55",
+      "variants": [
+        {
+          "zh_hant": "不活化疫苗",
+          "zh_hans": "不活化疫苗",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "滅活疫苗",
+          "zh_hans": "灭活疫苗",
+          "regions": {
+            "mainland": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "滅活疫苗",
+            "zh_hans": "灭活疫苗",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "不活化疫苗",
+            "zh_hans": "不活化疫苗",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-028",
+      "source_text": "greenstick fracture",
+      "category": "combat_casualty",
+      "url": "https://esaurus.org/greenstick-fracture/",
+      "source_updated": "2016-08-09T15:04:52",
+      "variants": [
+        {
+          "zh_hant": "旁彎骨折",
+          "zh_hans": "旁弯骨折",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "青枝骨折",
+          "zh_hans": "青枝骨折",
+          "regions": {
+            "mainland": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "青枝骨折",
+            "zh_hans": "青枝骨折",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "旁彎骨折",
+            "zh_hans": "旁弯骨折",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-029",
+      "source_text": "simple fracture",
+      "category": "combat_casualty",
+      "url": "https://esaurus.org/simple-fracture/",
+      "source_updated": "2016-08-09T14:59:35",
+      "variants": [
+        {
+          "zh_hant": "單純骨折",
+          "zh_hans": "单纯骨折",
+          "regions": {
+            "mainland": "widespread",
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "簡單骨折",
+          "zh_hans": "简单骨折",
+          "regions": {
+            "mainland": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "單純骨折",
+            "zh_hans": "单纯骨折",
+            "role": "widespread",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "簡單骨折",
+            "zh_hans": "简单骨折",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "單純骨折",
+            "zh_hans": "单纯骨折",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-030",
+      "source_text": "compound fracture",
+      "category": "combat_casualty",
+      "url": "https://esaurus.org/compound-fracture/",
+      "source_updated": "2016-08-09T14:54:28",
+      "variants": [
+        {
+          "zh_hant": "複雜性骨折",
+          "zh_hans": "复杂性骨折",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "複合骨折",
+          "zh_hans": "复合骨折",
+          "regions": {
+            "mainland": "widespread"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "複合骨折",
+            "zh_hans": "复合骨折",
+            "role": "widespread",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "複雜性骨折",
+            "zh_hans": "复杂性骨折",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-031",
+      "source_text": "closed fracture",
+      "category": "combat_casualty",
+      "url": "https://esaurus.org/closed-fracture/",
+      "source_updated": "2016-08-09T14:42:54",
+      "variants": [
+        {
+          "zh_hant": "封閉性骨折",
+          "zh_hans": "封闭性骨折",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        },
+        {
+          "zh_hant": "閉合性骨折",
+          "zh_hans": "闭合性骨折",
+          "regions": {
+            "mainland": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "閉合性骨折",
+            "zh_hans": "闭合性骨折",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "封閉性骨折",
+            "zh_hans": "封闭性骨折",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-032",
+      "source_text": "cardiopulmonary resuscitation",
+      "category": "medical_treatment",
+      "url": "https://esaurus.org/cardiopulmonary-resuscitation-cpr/",
+      "source_updated": "2016-08-08T22:06:03",
+      "variants": [
+        {
+          "zh_hant": "心肺復甦",
+          "zh_hans": "心肺复苏",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "心肺復甦術",
+          "zh_hans": "心肺复苏术",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "心肺復甦",
+            "zh_hans": "心肺复苏",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "心肺復甦術",
+            "zh_hans": "心肺复苏术",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-033",
+      "source_text": "occupational therapy",
+      "category": "medical_treatment",
+      "url": "https://esaurus.org/occupational-therapy/",
+      "source_updated": "2016-08-06T14:39:38",
+      "variants": [
+        {
+          "zh_hant": "作業療法",
+          "zh_hans": "作业疗法",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "職業療法",
+          "zh_hans": "职业疗法",
+          "regions": {
+            "mainland": "standardized"
+          }
+        },
+        {
+          "zh_hant": "職能治療",
+          "zh_hans": "职能治疗",
+          "regions": {
+            "taiwan": "standardized"
+          }
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "作業療法",
+            "zh_hans": "作业疗法",
+            "role": "standardized",
+            "source_label": ""
+          },
+          {
+            "zh_hant": "職業療法",
+            "zh_hans": "职业疗法",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "職能治療",
+            "zh_hans": "职能治疗",
+            "role": "standardized",
+            "source_label": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-034",
+      "source_text": "analgesic",
+      "category": "medical_treatment",
+      "url": "https://terms.naer.edu.tw/search/?query_term=analgesic&query_field=title&query_op=and",
+      "source_updated": "2017-07-24",
+      "variants": [
+        {
+          "zh_hant": "止痛劑",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3184848",
+          "source_row": "26",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=analgesic&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "鎮痛劑",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3184848",
+          "source_row": "26",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=analgesic&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "",
+          "zh_hans": "镇痛药",
+          "regions": {
+            "mainland": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3184848",
+          "source_row": "26",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=analgesic&query_field=title&query_op=and"
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "",
+            "zh_hans": "镇痛药",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "止痛劑",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          },
+          {
+            "zh_hant": "鎮痛劑",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-035",
+      "source_text": "blood transfusion",
+      "category": "medical_treatment",
+      "url": "https://terms.naer.edu.tw/search/?query_term=blood+transfusion&query_field=title&query_op=and",
+      "source_updated": "2017-07-24",
+      "variants": [
+        {
+          "zh_hant": "輸血法",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3184912",
+          "source_row": "90",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=blood+transfusion&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "",
+          "zh_hans": "输血",
+          "regions": {
+            "mainland": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3184912",
+          "source_row": "90",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=blood+transfusion&query_field=title&query_op=and"
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "",
+            "zh_hans": "输血",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "輸血法",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-036",
+      "source_text": "cerebral hemorrhage",
+      "category": "critical_care",
+      "url": "https://terms.naer.edu.tw/search/?query_term=cerebral+hemorrhage&query_field=title&query_op=and",
+      "source_updated": "2017-07-24",
+      "variants": [
+        {
+          "zh_hant": "大腦出血",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3184958",
+          "source_row": "136",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=cerebral+hemorrhage&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "",
+          "zh_hans": "脑出血",
+          "regions": {
+            "mainland": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3184958",
+          "source_row": "136",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=cerebral+hemorrhage&query_field=title&query_op=and"
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "",
+            "zh_hans": "脑出血",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "大腦出血",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-037",
+      "source_text": "cold injury",
+      "category": "environmental_injury",
+      "url": "https://terms.naer.edu.tw/search/?query_term=cold+injury&query_field=title&query_op=and",
+      "source_updated": "2017-07-24",
+      "variants": [
+        {
+          "zh_hant": "寒害",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3184977",
+          "source_row": "155",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=cold+injury&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "冷傷",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3184977",
+          "source_row": "155",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=cold+injury&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "",
+          "zh_hans": "冻伤",
+          "regions": {
+            "mainland": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3184977",
+          "source_row": "155",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=cold+injury&query_field=title&query_op=and"
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "",
+            "zh_hans": "冻伤",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "寒害",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          },
+          {
+            "zh_hant": "冷傷",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-038",
+      "source_text": "electric shock",
+      "category": "environmental_injury",
+      "url": "https://terms.naer.edu.tw/search/?query_term=electric+shock&query_field=title&query_op=and",
+      "source_updated": "2017-07-24",
+      "variants": [
+        {
+          "zh_hant": "電擊",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185076",
+          "source_row": "254",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=electric+shock&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "",
+          "zh_hans": "触电",
+          "regions": {
+            "mainland": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185076",
+          "source_row": "254",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=electric+shock&query_field=title&query_op=and"
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "",
+            "zh_hans": "触电",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "電擊",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-039",
+      "source_text": "infectious diseases",
+      "category": "infectious_disease",
+      "url": "https://terms.naer.edu.tw/search/?query_term=infectious+diseases&query_field=title&query_op=and",
+      "source_updated": "2017-07-24",
+      "variants": [
+        {
+          "zh_hant": "感染性疾病",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185226",
+          "source_row": "404",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=infectious+diseases&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "傳染性疾病",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185226",
+          "source_row": "404",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=infectious+diseases&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "",
+          "zh_hans": "传染病",
+          "regions": {
+            "mainland": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185226",
+          "source_row": "404",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=infectious+diseases&query_field=title&query_op=and"
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "",
+            "zh_hans": "传染病",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "感染性疾病",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          },
+          {
+            "zh_hant": "傳染性疾病",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-040",
+      "source_text": "mushroom poisoning",
+      "category": "environmental_injury",
+      "url": "https://terms.naer.edu.tw/search/?query_term=mushroom+poisoning&query_field=title&query_op=and",
+      "source_updated": "2017-07-24",
+      "variants": [
+        {
+          "zh_hant": "蕈中毒",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185349",
+          "source_row": "527",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=mushroom+poisoning&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "",
+          "zh_hans": "毒蕈中毒",
+          "regions": {
+            "mainland": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185349",
+          "source_row": "527",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=mushroom+poisoning&query_field=title&query_op=and"
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "",
+            "zh_hans": "毒蕈中毒",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "蕈中毒",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ]
+      }
+    },
+    {
+      "id": "RG-041",
+      "source_text": "radioactive contamination",
+      "category": "cbrn_exposure",
+      "url": "https://terms.naer.edu.tw/search/?query_term=radioactive+contamination&query_field=title&query_op=and",
+      "source_updated": "2017-07-24",
+      "variants": [
+        {
+          "zh_hant": "放射性汙染",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185485",
+          "source_row": "663",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=radioactive+contamination&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "放射污染",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185485",
+          "source_row": "663",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=radioactive+contamination&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "放射性沾汙",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185485",
+          "source_row": "663",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=radioactive+contamination&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "放射線物質汙染",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185485",
+          "source_row": "663",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=radioactive+contamination&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "游離輻射污染",
+          "zh_hans": "",
+          "regions": {
+            "taiwan": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185485",
+          "source_row": "663",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=radioactive+contamination&query_field=title&query_op=and"
+        },
+        {
+          "zh_hant": "",
+          "zh_hans": "放射性污染",
+          "regions": {
+            "mainland": "cross_strait"
+          },
+          "source_label": "兩岸對照",
+          "source_id": "3185485",
+          "source_row": "663",
+          "source_url": "https://terms.naer.edu.tw/search/?query_term=radioactive+contamination&query_field=title&query_op=and"
+        }
+      ],
+      "preferred_by_region": {
+        "mainland": [
+          {
+            "zh_hant": "",
+            "zh_hans": "放射性污染",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ],
+        "hong_kong": [],
+        "taiwan": [
+          {
+            "zh_hant": "放射性汙染",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          },
+          {
+            "zh_hant": "放射污染",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          },
+          {
+            "zh_hant": "放射性沾汙",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          },
+          {
+            "zh_hant": "放射線物質汙染",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          },
+          {
+            "zh_hant": "游離輻射污染",
+            "zh_hans": "",
+            "role": "cross_strait",
+            "source_label": "兩岸對照"
+          }
+        ]
+      }
+    }
+  ]
+}
